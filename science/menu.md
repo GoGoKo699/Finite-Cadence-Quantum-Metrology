@@ -81,7 +81,7 @@ Compare two dimensionless frequencies $`x`$ and $`x+h`$ in the band, with $`0\lt
 B=\sum_{\rm far}\big(1+|x-u|^{-2}\big).
 ```
 
-The half trace distance between final states including all records is at most
+The trace distance (half the trace norm of the difference) between final states including all records is at most
 
 ```math
 C h (A+\sqrt B).
