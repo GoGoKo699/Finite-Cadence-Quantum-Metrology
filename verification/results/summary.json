@@ -100,6 +100,28 @@
         "balanced_gauge_cases": 12,
         "long_gauge_cases": 12
       }
+    },
+    {
+      "script": "check_menu.py",
+      "status": "pass",
+      "summary": {
+        "scan": {
+          "paths": 2592,
+          "nonzero_lifts": 2436,
+          "minimum_good_visibility": 0.9588479110020989,
+          "max_error_times_first_bad_length": 0.6913368639946071
+        },
+        "charging": {
+          "budgets": 15,
+          "max_charged_fraction": 0.08201455166523193
+        },
+        "split": {
+          "N": 16777216,
+          "K": 8,
+          "near_over_single_schedule_bound": 3.0,
+          "far_over_union_bound": 0.47638117091242094
+        }
+      }
     }
   ],
   "status": "pass"

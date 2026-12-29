@@ -49,7 +49,7 @@ $`\mathstrut{M}`$ such that every allowed protocol satisfies
 \begin{aligned}
 I_{\mathrm{data}}(\omega)\le NM,\qquad \omega\in[-W,W],
 \end{aligned}
-\tag{C1}
+\quad (\mathrm{C}1)
 ```
 
 and its minimax mean-squared error obeys
@@ -60,7 +60,7 @@ R_T:=\inf_{\mathsf P}\sup_{\omega\in[-W,W]}
 \mathbb E_\omega(\widehat\omega-\omega)^2
 \ \ge\ \frac{1}{NM+\pi^2/W^2}.
 \end{aligned}
-\tag{C2}
+\quad (\mathrm{C}2)
 ```
 
 In particular $`\mathstrut{R_T=\Omega(T^{-1})}`$. This is a lower bound, not a general
@@ -94,7 +94,7 @@ V_{\delta,\boldsymbol j,\boldsymbol t}
  e^{K_\delta(t_m-t_{m-1})}\cdots
  L_{j_1}e^{K_\delta t_1}.
 \end{aligned}
-\tag{C3}
+\quad (\mathrm{C}3)
 ```
 
 The no-jump term is $`\mathstrut{e^{K_\delta\tau}}`$. The expansion converges in finite
@@ -130,7 +130,7 @@ product in (C3) lies in $`\mathstrut{\mathcal A}`$, so
 \begin{aligned}
 \mathcal V_\delta\subseteq\mathcal A.
 \end{aligned}
-\tag{C4}
+\quad (\mathrm{C}4)
 ```
 
 For the reverse inclusion, fix any word $`\mathstrut{L_{j_m}\cdots L_{j_1}}`$ and take
@@ -150,7 +150,7 @@ It is already closed in finite dimension. Consequently
 \begin{aligned}
 \mathcal A e^{K_\delta\tau}\subseteq\mathcal V_\delta.
 \end{aligned}
-\tag{C5}
+\quad (\mathrm{C}5)
 ```
 
 The exponential is invertible, with $`\mathstrut{e^{-K_\delta\tau}\in\mathcal A}`$.
@@ -162,7 +162,7 @@ $`\mathstrut{\mathcal A}`$. Combining (C4) and (C5) proves
 \boxed{\mathcal V_\delta=\mathcal A\quad
 \text{for every real }\delta.}
 \end{aligned}
-\tag{C6}
+\quad (\mathrm{C}6)
 ```
 
 No positive probability has been assigned to simultaneous jumps or to a
@@ -189,7 +189,7 @@ $`\mathstrut{\mathcal K=[-W-C,W+C]}`$ therefore gives
 \lambda_*:=\min_{\delta\in\mathcal K}
 \lambda_{\min}\!\left(J_\delta\big|_{\mathcal A}\right)>0.
 \end{aligned}
-\tag{C7}
+\quad (\mathrm{C}7)
 ```
 
 The fixed support also gives
@@ -211,7 +211,7 @@ channels. Diamond-norm contraction and the normalized Choi input imply
 \begin{aligned}
 \|\dot J_\delta\|_1\le\tau D_G.
 \end{aligned}
-\tag{C8}
+\quad (\mathrm{C}8)
 ```
 
 For the unnormalized Choi operator $`\mathstrut{\Gamma_\delta=dJ_\delta}`$, the channel
@@ -224,7 +224,7 @@ right-logarithmic-derivative (RLD) Fisher information is
 \left[\dot\Gamma_\delta\Gamma_\delta^+\dot\Gamma_\delta\right]
 \right\|_\infty.
 \end{aligned}
-\tag{C9}
+\quad (\mathrm{C}9)
 ```
 
 Here $`\mathstrut{+}`$ means the inverse on the support, extended by zero. The support
@@ -242,7 +242,7 @@ is bounded by its trace. Thus
 &\le \frac{d\tau^2D_G^2}{\lambda_*}
 =:M\lt \infty,\qquad \delta\in\mathcal K.
 \end{aligned}
-\tag{C10}
+\quad (\mathrm{C}10)
 ```
 
 The bound is deliberately nonoptimal. Its role is to be finite and
@@ -271,7 +271,7 @@ Eq. (5.222), states
 (\rho_\omega)\right]
 \le \widehat I(\mathcal E_\omega)+\widehat I(\rho_\omega).
 \end{aligned}
-\tag{C11}
+\quad (\mathrm{C}11)
 ```
 
 It permits arbitrary ancillary memory and already accounts for
@@ -295,7 +295,7 @@ Direct differentiation of each block gives
 =I(p_\omega)+
 \sum_h p_\omega(h)\widehat I(\rho_{\omega,h}).
 \end{aligned}
-\tag{C12}
+\quad (\mathrm{C}12)
 ```
 
 Indeed the cross term is proportional to
@@ -347,7 +347,7 @@ I(\pi_W)=\int_{-W}^{W}
 \frac{[\pi_W'(\omega)]^2}{\pi_W(\omega)}\,d\omega
 =\frac{\pi^2}{W^2}.
 \end{aligned}
-\tag{C13}
+\quad (\mathrm{C}13)
 ```
 
 Let $`\mathstrut{q(\omega,y)=\pi_W(\omega)p_\omega(y)}`$ be the joint distribution of
@@ -359,7 +359,7 @@ Integration by parts, using the zero prior at the endpoints, gives
 \begin{aligned}
 \mathbb E_q[(\widehat\omega(y)-\omega)s(\omega,y)]=1.
 \end{aligned}
-\tag{C14}
+\quad (\mathrm{C}14)
 ```
 
 The conditional data score has mean zero. Hence
