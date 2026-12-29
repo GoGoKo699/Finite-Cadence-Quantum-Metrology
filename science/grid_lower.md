@@ -17,7 +17,7 @@ One sensor evolves during a cell of duration $`\mathstrut{\tau>0}`$ according to
 &\frac{d\rho}{dt}=-i[(\omega-c)Z/2,\rho]
 +\gamma(X\rho X-\rho).
 \end{aligned}
-\tag*{(L1)}
+\quad (\mathrm{L}1)
 ```
 
 The rate is strictly positive. For uniform constants, fix
@@ -44,7 +44,7 @@ For
 &\qquad
 T\ge\max\{\tau,1/(2W)\},
 \end{aligned}
-\tag*{(L2)}
+\quad (\mathrm{L}2)
 ```
 
 every allowed protocol has minimax mean-squared error at least
@@ -55,7 +55,7 @@ every allowed protocol has minimax mean-squared error at least
 \ge\frac{1}{32T^2}
 +\frac{\tau\Delta^2}{2T(C_R+16\pi^2)},
 \end{aligned}
-\tag*{(L3)}
+\quad (\mathrm{L}3)
 ```
 
 where $`\mathstrut{C_R}`$ is given explicitly below and depends only on the fixed
@@ -72,7 +72,7 @@ construction gives, for known $`\mathstrut{\gamma>0}`$,
 =\Theta\!\left(T^{-2}+\frac{\tau\Delta^2}{T}\right),\\
 &\qquad 0\lt \Delta\le\Delta_0\le W.
 \end{aligned}
-\tag*{(L4)}
+\quad (\mathrm{L}4)
 ```
 
 The upper bound also requires available grid points nearest to the
@@ -99,7 +99,7 @@ $`\mathstrut{\gamma}`$. Its trajectory unitary is
 &U_{\mathrm{path}}=X^{N(\tau)}e^{-i\delta S Z/2},\qquad
 S=\int_0^\tau(-1)^{N(t)}\,dt.
 \end{aligned}
-\tag*{(L5)}
+\quad (\mathrm{L}5)
 ```
 
 The jump probabilities are independent of $`\mathstrut{\delta}`$, because the jump
@@ -141,7 +141,7 @@ Exactly one jump gives the unnormalized density of $`\mathstrut{S}`$
 &p_1(s)=\frac{\gamma e^{-\gamma\tau}}2,
 \qquad -\tau\le s\le\tau.
 \end{aligned}
-\tag*{(L6)}
+\quad (\mathrm{L}6)
 ```
 
 For exactly two jumps at $`\mathstrut{t_1\lt t_2}`$, one has
@@ -153,7 +153,7 @@ change of variables gives
 &p_2(s)=\frac{\gamma^2e^{-\gamma\tau}}4(\tau+s),
 \qquad -\tau\le s\le\tau.
 \end{aligned}
-\tag*{(L7)}
+\quad (\mathrm{L}7)
 ```
 
 On the common interval $`\mathstrut{[-\tau/2,\tau/2]}`$, both densities are at least
@@ -180,7 +180,7 @@ Consequently
 \left[1-\left|\mathrm{sinc}(\delta\tau/2)\right|\right],\\
 &\qquad \mathrm{sinc}x=\frac{\sin x}{x}.
 \end{aligned}
-\tag*{(L8)}
+\quad (\mathrm{L}8)
 ```
 
 The bracket is strictly positive whenever $`\mathstrut{\delta\ne0}`$, including large
@@ -195,7 +195,7 @@ The elementary global bound
 \begin{aligned}
 &1-|\mathrm{sinc}x|\ge\frac18\min\{x^2,1\}
 \end{aligned}
-\tag*{(L9)}
+\quad (\mathrm{L}9)
 ```
 
 can be checked as follows. For $`\mathstrut{|x|\le1}`$, the alternating sine bound gives
@@ -214,7 +214,7 @@ C_0=\frac{e^{-\Gamma\tau}}{64}
 \min\!\left\{\frac{\gamma_-\tau}{2},
 \frac{(\gamma_-\tau)^2}{8}\right\}>0.
 \end{aligned}
-\tag*{(L10)}
+\quad (\mathrm{L}10)
 ```
 
 For context, this quadratic rank opening has a matching order upper
@@ -227,7 +227,7 @@ four-dimensional matrix has minimum eigenvalue at most $`\mathstrut{1/4}`$. Henc
 &\lambda_{\min}(J_\delta)
 \le\frac14\min\{(\delta\tau)^2,1\}.
 \end{aligned}
-\tag*{(L11)}
+\quad (\mathrm{L}11)
 ```
 
 The constants in (L10) are intentionally loose; no sharp limit in
@@ -245,7 +245,7 @@ path law give
 &\|\dot J_\delta\|_1\le\tau,\qquad
 \mathrm{Tr}(\dot J_\delta^2)\le\tau^2.
 \end{aligned}
-\tag*{(L12)}
+\quad (\mathrm{L}12)
 ```
 
 For $`\mathstrut{\delta\ne0}`$, let $`\mathstrut{\Gamma_\delta=2J_\delta}`$. The inherited channel
@@ -260,7 +260,7 @@ RLD formula and positivity give
 &\le2\mathrm{Tr}(\dot J_\delta J_\delta^{-1}\dot J_\delta)\\
 &\le\frac{2\tau^2}{C_0\min\{(\delta\tau)^2,1\}}.
 \end{aligned}
-\tag*{(L13)}
+\quad (\mathrm{L}13)
 ```
 
 For every lattice offset and $`\mathstrut{\Delta\le W}`$, an entire interval between
@@ -286,7 +286,7 @@ $`\mathstrut{\tau\Delta\le4}`$, (L13) therefore gives
 \le\frac{C_R}{\Delta^2},\\
 &\qquad C_R=\frac{32}{C_0}.
 \end{aligned}
-\tag*{(L14)}
+\quad (\mathrm{L}14)
 ```
 
 The supremum includes arbitrarily large positive or negative grid
@@ -308,7 +308,7 @@ final readout distribution consequently satisfies
 \le\frac{NC_R}{\Delta^2},\qquad
 \omega\in\mathcal I_\Delta.
 \end{aligned}
-\tag*{(L15)}
+\quad (\mathrm{L}15)
 ```
 
 This covers alternating grid values from one cell to the next, adaptive
@@ -344,7 +344,7 @@ condition,
 \ge\frac{1}{\mathbb E_{\pi_\Delta}I_{\mathrm{data}}+I(\pi_\Delta)}\\
 &\ge\frac{\Delta^2}{NC_R+16\pi^2}.
 \end{aligned}
-\tag*{(L16)}
+\quad (\mathrm{L}16)
 ```
 
 For $`\mathstrut{N\ge1}`$, the right-hand side is at least
@@ -361,7 +361,7 @@ diameter of $`\mathstrut{Z/2}`$ is one, so Duhamel's formula gives
 \mathcal E_{\omega'-c}^{(\tau)}\|_\diamond
 \le\tau|\omega-\omega'|.
 \end{aligned}
-\tag*{(L17)}
+\quad (\mathrm{L}17)
 ```
 
 The hybrid argument for an adaptive sequence of at most $`\mathstrut{N}`$ cells
@@ -380,7 +380,7 @@ The optimal equal-prior testing error is at least $`\mathstrut{1/4}`$, hence
 \begin{aligned}
 &R(T,\Delta;\gamma)\ge\frac{1}{16T^2}.
 \end{aligned}
-\tag*{(L18)}
+\quad (\mathrm{L}18)
 ```
 
 Taking half the sum of (L18) and the consequence of (L16) proves (L3),
