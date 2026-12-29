@@ -151,6 +151,16 @@ The restriction $`\mathstrut{\Delta_0\le W}`$ ensures an interior lattice gap fo
 
 The known-positive-rate grid result is not a theorem for unknown rates. At zero noise the particular grid obstruction disappears.
 
+## Result 4. A menu of compensation schedules
+
+Keep the transverse qubit, known positive rate and fixed duration. Replace the grid by calibrated real settings. For a predetermined pilot schedule and one classical choice among $`K`$ predetermined suffix schedules, the [one-message law](menu.md) gives
+
+```math
+R^*_{N,K}=\Theta\!\left(N^{-2}+(NK)^{-4/3}\right)
+```
+
+on the fixed small band specified there. The constraint covers all data dependence of the physical field, including timing. It leaves boundary instruments and ancillary storage adaptive. The proof uses the corrected visibility bound and the off-resonance physical channel information bound. No repeated field feedback is needed for the upper bound.
+
 ## Boundaries and proof dependencies
 
 The [related-work account](../references/RELATED_WORK.md) credits algebraic QEC, fast HNLS, local channel-metrology criteria, RLD chain rules, exact transverse responses and earlier adaptive-estimation ideas. The present claims use these inputs with the exact physical cell and a complete global budget argument.

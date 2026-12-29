@@ -315,7 +315,7 @@ Dependency links name earlier milestones whose ideas are needed. They describe t
 
 **Central question:** How does limited compensation resolution change the best useful coherent block and the total sensing bill?
 
-**Understanding target:** Explain why the block length balances interval width against squared grid spacing in dimensionless variables. Connect the reduced sign margin to additional repetitions, count both independent quadrature batches, and follow the deterministic cost bound that produces inverse-square plus grid-dependent inverse-time risk. Distinguish this batch count from the logarithm-squared count of the continuous-field protocol.
+**Understanding target:** Explain why the block length balances interval width against squared grid spacing in dimensionless variables. Connect the reduced sign margin to additional repetitions, count both independent quadrature batches, and follow the deterministic cost bound that produces inverse-square plus grid-dependent inverse-time risk. Distinguish this batch count from the logarithm-squared count of the continuous-field protocol. For [preset scans](../science/menu.md#a-scan-with-a-preset-field), explain why quadrupling coherent depth roughly doubles the number of candidate fields at fixed width. Count unused quadratures as well as the selected data.
 
 **Dependencies and story role:** [M09](#m09--charge-every-history-to-one-budget), [M16](#m16--refine-an-interval-without-knowing-the-exact-slope), [M17](#m17--complete-the-globally-paid-heisenberg-construction), [M24](#m24--estimate-more-finely-than-the-physical-grid). This closes the grid construction at the global, hard-budget level.
 
@@ -339,7 +339,7 @@ Dependency links name earlier milestones whose ideas are needed. They describe t
 
 **Central question:** How can a lower bound remain valid when a controller switches or dithers among grid fields after every cell?
 
-**Understanding target:** Explain why the middle half of an interior lattice gap stays a definite distance from every allowed field value. Use that fact to understand the uniform per-cell information bound, the full-history chain rule and the smooth-prior risk bound. Identify why the common condition $`\mathstrut{\Delta\le W}`$ guarantees a suitable gap for every offset.
+**Understanding target:** Explain why the middle half of an interior lattice gap stays a definite distance from every allowed field value. Use that fact to understand the uniform per-cell information bound, the full-history chain rule and the smooth-prior risk bound. Identify why the common condition $`\mathstrut{\Delta\le W}`$ guarantees a suitable gap for every offset. For the [one-message converse](../science/menu.md#a-single-index-cannot-cover-every-frequency), replace the empty grid gap by an average over frequencies. Explain why near cells must be frozen and why the pilot state must be compared before fixing the message.
 
 **Dependencies and story role:** [M19](#m19--bound-information-in-the-whole-adaptive-record), [M20](#m20--convert-the-information-bound-into-the-classification), [M26](#m26--find-the-obstruction-before-choosing-a-decoder). This turns the physical support calculation into the grid obstruction for arbitrary allowed controllers.
 
@@ -351,7 +351,7 @@ Dependency links name earlier milestones whose ideas are needed. They describe t
 
 **Central question:** What must improve with the sensing horizon when the recovery clock itself stays fixed?
 
-**Understanding target:** Combine the grid upper and lower bounds to read $`\mathstrut{R_T^*=\Theta(T^{-2}+\tau\Delta^2/T)}`$ uniformly over the stated spacings and offsets. Explain the crossover and why $`\mathstrut{\Delta=O((\tau T)^{-1/2})}`$ retains Heisenberg order at fixed model parameters. Distinguish the known-positive-rate grid theorem from the unknown-bounded-rate continuous-field sufficiency theorem, and distinguish the actual jump algebra from its known envelope when rates may vanish.
+**Understanding target:** Combine the grid upper and lower bounds to read $`\mathstrut{R_T^*=\Theta(T^{-2}+\tau\Delta^2/T)}`$ uniformly over the stated spacings and offsets. Explain the crossover and why $`\mathstrut{\Delta=O((\tau T)^{-1/2})}`$ retains Heisenberg order at fixed model parameters. Distinguish the known-positive-rate grid theorem from the unknown-bounded-rate continuous-field sufficiency theorem, and distinguish the actual jump algebra from its known envelope when rates may vanish. Compare the [schedule menu](../science/menu.md) with a physical grid. Derive the square-root menu threshold from the cost of a preset scan and the lower bound on a union of field lists.
 
 **Dependencies and story role:** [M13](#m13--one-decoder-corrects-an-entire-algebra), [M20](#m20--convert-the-information-bound-into-the-classification), [M25](#m25--pay-for-both-quadratures-and-all-grid-refinements), [M27](#m27--use-one-grid-gap-to-constrain-every-adaptive-policy). This integrates the grid branch with the general classification.
 
@@ -375,7 +375,7 @@ Dependency links name earlier milestones whose ideas are needed. They describe t
 
 **Central question:** How do the fixed-cadence criterion, correction budget and field resolution fit into one physical account?
 
-**Understanding target:** Explain why the full noise algebra governs fixed-cadence protection, how least polynomial degree controls the correction budget for commuting Gaussian dephasing, and how a compensation grid limits an otherwise correctable transverse qubit. State which results need a sufficiently small cell, known rates, a calibrated field or a globally identifiable band.
+**Understanding target:** Explain why the full noise algebra governs fixed-cadence protection, how least polynomial degree controls the correction budget for commuting Gaussian dephasing, and how a compensation grid limits an otherwise correctable transverse qubit. State which results need a sufficiently small cell, known rates, a calibrated field or a globally identifiable band. Distinguish cell duration, total cell count, achievable field spacing and [information sent to the field](../science/menu.md). Identify which cost survives fully adaptive measurements in each experiment.
 
 **Dependencies and story role:** [M11](#m11--assemble-the-fixed-cadence-question), [M17](#m17--complete-the-globally-paid-heisenberg-construction), [M20](#m20--convert-the-information-bound-into-the-classification), [M22](#m22--compare-the-fast-and-fixed-clocks-globally), [M28](#m28--interpret-the-matched-resolution-law-with-its-quantifiers), [M29](#m29--follow-the-evidence-from-ingredient-to-conclusion). This is the narrative phase's final synthesis.
 

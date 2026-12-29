@@ -29,3 +29,17 @@ The source uses column-stacking for numerical superoperators and explicitly cons
 The arbitrary-ancilla adaptive converse uses the cited channel RLD chain rule and the written full-history argument. Numerical eigenvalues do not prove exact Kraus support for all parameters. A finite margin grid does not prove a uniform inequality, and no finite simulation establishes the infinite-horizon rate. The global upper bounds therefore give explicit constants, first-failure risk accounting and deterministic budget selection in their proof files.
 
 These calculations assume the exact mathematical model. They do not simulate faulty recovery, calibration drift, non-Markovian baths, hidden environment monitoring or subcell controls. No laboratory performance or optimal gate count is inferred from them.
+
+## Standalone check for one classical message
+
+From the repository root, run this additional check with Python 3.8 or later and its standard library.
+
+```bash
+python3 verification/check_menu.py
+```
+
+The script prints JSON to standard output. The main runner includes these results alongside the six earlier checks. A failed test raises an exception.
+
+- **Phase recovery.** With unit cell time, flip rate $`1/2`$ and half bandwidth $`W=1/64`$, the script uses the exact $`f(z)`$ in [U6](../science/grid_upper.md#2-exact-corrected-cell). Each dyadic length $`\ell`$ has a preset net of field midpoints. The previous estimate selects which pair of quadratures to analyze. The check perturbs each quadrature by up to $`1/128`$ and recovers the winding number by comparison with the previous prediction. It also reverses the quadratures from each possible first bad stage through $`L=2^{16}`$. Limiting each move to $`3/(8\ell)`$ should keep the final error below $`1/\ell`$ when the first bad length is $`\ell`$. The 2,592 cases are deterministic perturbations, without Monte Carlo sampling.
+- **Cell budget.** For 15 pairs of $`N,K`$ on both sides of the crossover, the check charges the full pilot, then a scan over the maximum padded subband width. Both quadratures and every field are included. It checks the concentration budgets and sums the squared error allowances for first failure. The very large cell counts are evaluated symbolically to accommodate conservative constants. Only the stage totals are computed.
+- **Converse.** For eight preset suffixes sharing one pilot, exact rational integration compares the largest near-field slot count at each frequency with the count across the menu. In this example the integrated maximum is three times the single-schedule bound. The script also integrates the inverse squared detuning on far intervals. This tests why the menu size enters the bound. The information inequality for arbitrary quantum memory is a separate analytic step.

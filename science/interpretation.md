@@ -60,3 +60,7 @@ The four-level example makes this concrete: its exact channel has fundamental pe
 The [source comparison](../references/RELATED_WORK.md) credits the prior error-correction and channel-estimation tools. In particular, correcting a generated noise algebra and obtaining a local useful tangent are not new general principles. The scientific comparison here is the exact simultaneous physical semigroup, global risk with all sensing time charged, the converse for arbitrary fixed-boundary strategies, a sharp correction count for commuting noise, and a separate tradeoff for a finite compensation grid.
 
 The [finite checks](../verification/README.md) test formulas and representative implementations. The physical conclusions rest on the stated analytical hypotheses. They do not assert fault tolerance with imperfect operations or universal applicability to other noise models.
+
+## Feedback to the field
+
+A continuously tunable field can still be starved of information. With no data reaching the field controller, long coherent measurements require scanning many possible centers. A first estimate sent once confines the scan to a smaller region. The [menu theorem](menu.md) identifies exactly how the scan cost decreases with the number of possible messages. Unlimited local processing of the readout cannot remove this cost. A protocol limited by field spacing and by the number of messages simultaneously would be a different optimization.

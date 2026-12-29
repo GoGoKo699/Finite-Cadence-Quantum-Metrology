@@ -77,3 +77,9 @@ The same repository's [cubic construction](../science/fast_fixed_separation.md) 
 The positive classification concerns existence of a sufficiently small cadence selected once, not every externally supplied cadence or every broad band at a fixed clock. Aliasing can prevent global identification. The general negative result is an $`\mathstrut{\Omega(T^{-1})}`$ lower bound, not a universal claim that SQL risk is attainable. The grid upper bound uses a known positive qubit jump rate; the unknown-rate general sufficiency result is a different statement.
 
 These comparisons identify the mathematical ingredients and operational differences on which the repository relies. They do not certify exhaustive priority, universality beyond the stated noise class, or performance with imperfect controls.
+
+## One message and a fixed clock
+
+The [one-message theorem](../science/menu.md) uses the same transverse response as the [grid construction](../science/grid_upper.md), and the physical information estimate L13 in the [grid converse](../science/grid_lower.md). The RLD chain rule used there is an imported ingredient. The new step is to freeze near-resonant cells, compare far cells along a regular path and integrate the two costs over the union of possible lists. The upper bound pays for a whole predetermined scan before selecting its useful data.
+
+The [feedback budget problem](https://github.com/GoGoKo699/Quantum-Feedback-Budget-Metrology/tree/d624d1522eb742b364f7ce6e3ac2abffb918dd1e) counts interventions with jump information. [Thermometry with feedback](https://github.com/GoGoKo699/Quantum-Thermometry-Feedback/tree/6e1753171c1a235449fc7e7a60650cf5011849fb) concerns prepared thermal probes. Here no jumps are reported, a single field choice indexes a complete future schedule, and quantum memory is available across all sensing cells. The number of classical messages is independent of the number of possible field amplitudes.

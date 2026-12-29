@@ -2,6 +2,16 @@
 
 **When can a finite-rate correction clock preserve Heisenberg precision, and how many cells does it take?** The project studies exact noisy sensing between boundary operations and measures precision by worst-case mean-square frequency error.
 
+## One message can restore inverse-square precision
+
+For a qubit under transverse bit flips, suppose the field controller runs a preset pilot and then receives a single index selecting one of $`K`$ complete schedules. Every schedule can vary the calibrated field from cell to cell. Other boundary operations retain full feedback. With a known positive flip rate and fixed sufficiently narrow frequency band, the optimal mean-square error over $`N`$ cells is
+
+```math
+R^*_{N,K}=\Theta\!\left(N^{-2}+(NK)^{-4/3}\right).
+```
+
+A preset schedule alone gives order $`N^{-4/3}`$. A menu of order $`\sqrt N`$ schedules reaches inverse-square error. The [one-message theorem](science/menu.md) counts every pilot cell and every unused reading. It separates the information sent to the controller from the physical resolution of the field.
+
 ## Optimal correction budgets for commuting dephasing
 
 For known commuting jumps, let $`\mathstrut{s}`$ be the least polynomial degree needed to express the signal on their joint spectrum, and set $`\mathstrut{m=\lceil s/2\rceil}`$. Every cell used for localization or measurement counts. With total sensing time $`\mathstrut{T}`$ and a common cell duration $`\mathstrut{h}`$, the optimal risk is
@@ -21,7 +31,7 @@ For a finite-dimensional sensor with Hermitian Lindblad noise, let $`\mathstrut{
 | $`\mathstrut{G\notin\mathcal A}`$ | A sufficiently small correction interval can be chosen once, independently of the sensing budget $`\mathstrut{T}`$, to attain global minimax mean-square error $`\mathstrut{\Theta(T^{-2})}`$. |
 | $`\mathstrut{G\in\mathcal A}`$ | Every fixed positive interval has an $`\mathstrut{\Omega(T^{-1})}`$ error lower bound, even with adaptive boundary instruments and arbitrary noiseless ancillary memory, for each fixed bounded compensation range. |
 | Four-level example $`\mathstrut{L=\mathrm{diag}(-3,-1,1,3)}`$, $`\mathstrut{G=L^3}`$ | Arbitrarily fast correction permits global $`\mathstrut{\Theta(T^{-2})}`$ error, but every positive fixed clock obeys the preceding lower bound. |
-| Transverse qubit with known positive noise rate and compensation-grid spacing $`\mathstrut{\Delta}`$ | In the stated small-band regime, the optimal error is $`\mathstrut{\Theta(T^{-2}+\tau\Delta^2/T)}`$, uniformly over grid offsets and $`\mathstrut{0<\Delta\le\Delta_0\le W}`$. |
+| Transverse qubit with known positive noise rate and compensation-grid spacing $`\mathstrut{\Delta}`$ | In the stated small-band regime, the optimal error is $`\mathstrut{\Theta(T^{-2}+\tau\Delta^2/T)}`$, uniformly over grid offsets and $`\mathstrut{0\lt\Delta\le\Delta_0\le W}`$. |
 
 The lower bound in the second row does not assert that the standard quantum limit is attainable when the parameter is unidentifiable. In the first row the interval is **chosen sufficiently small**, rather than supplied arbitrarily. Every trial, including an unsuccessful localization trial, is charged to a deterministic total sensing-time budget.
 
@@ -46,7 +56,7 @@ The full generated-algebra correction principle, local channel-metrology criteri
 
 The educational anchor is Michael A. Nielsen and Isaac L. Chuang, *Quantum Computation and Quantum Information*, **10th Anniversary Edition (2010)**. Its treatment of quantum operations, distinguishability and error correction supplies the foundation; the finite-cadence sensing and global estimation arguments are developed here.
 
-Start with the [Nielsen–Chuang bridge](learning/NIELSEN_CHUANG_BRIDGE.md) for a physical example, notation and the steps connecting the textbook to the results. Then use the [30-milestone understanding map](learning/MILESTONES.md): 11 background milestones assemble the experimental and statistical framework, and 19 narrative milestones connect the construction, converse, correction budgets and compensation-grid law. Each milestone points to its supporting science. The map is a route to the project's main ideas and limitations; the specialist proofs retain the technical details.
+Start with the [Nielsen–Chuang bridge](learning/NIELSEN_CHUANG_BRIDGE.md) for a physical example, notation and the steps connecting the textbook to the results. Then use the [30-milestone understanding map](learning/MILESTONES.md): 11 background milestones assemble the experimental and statistical framework, and 19 narrative milestones connect the construction, converse, correction budgets, compensation grid and one-message law. Each milestone points to its supporting science. The map is a route to the project's main ideas and limitations; the specialist proofs retain the technical details.
 
 ## Reproduce the finite checks
 
@@ -57,7 +67,7 @@ python3 -m pip install -r verification/requirements.txt
 python3 verification/run_all.py
 ```
 
-The suite checks noncommuting algebra recovery and exact channel derivatives, the transverse-qubit response, grid-estimator margins, physical Choi bounds, the four-level fast protocol, and polynomial-syndrome and channel-information calculations for the correction-budget law. It writes numerical results under `verification/results/`. Finite matrix computations support their tested cases; the general and asymptotic statements depend on the analytical proofs.
+The suite checks preset scans and the one-message crossover, noncommuting algebra recovery and exact channel derivatives, the transverse-qubit response, grid-estimator margins, physical Choi bounds, the four-level fast protocol, and polynomial-syndrome and channel-information calculations for the correction-budget law. It writes numerical results under `verification/results/`. Finite matrix computations support their tested cases; the general and asymptotic statements depend on the analytical proofs.
 
 ## Scope
 

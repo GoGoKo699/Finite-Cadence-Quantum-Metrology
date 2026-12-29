@@ -301,6 +301,12 @@ When $`\mathstrut{m\ge2}`$, inverse-square risk needs and suffices with a cell b
 
 An equal-cell schedule attains the variable-duration law. The [converse](../science/cadence_budget_converse.md) bounds information from both short and long cells, including durations chosen from earlier outcomes. The fixed-clock support argument only establishes an inverse-time lower bound with a clock-dependent constant; the short-cell information bound is what quantifies that constant's relevance as the cadence changes. Identification still matters for a separately supplied clock. The [four-level alias example](../science/fast_fixed_separation.md#5-exact-aliases-and-an-alias-free-sql-upper-bound) exhibits a band where two frequencies give identical cell channels and a band on which inverse-time precision is attainable.
 
+## From a corrected probe to a preset scan
+
+Use the encoded probe and the two conjugate measurements above. Suppose that improving the phase resolution fourfold requires a coherent sequence four times as long. The phase slope grows by four. For visibility the detuning must decrease by only a factor of two, because its leading cost is quadratic. A preset scan therefore needs roughly twice as many field points across the same interval and spends about eight times as many cells. Squared error then falls by a factor of sixteen. This is the origin of the four-thirds exponent.
+
+Try sending the controller the half of the interval indicated by an early estimate. It can concentrate the entire next scan there, allowing overlap for a possible error near the midpoint. The [one-message construction](../science/menu.md) extends this idea to many intervals. Readout may still use the full estimate to select which records to analyze. For the converse, first compare pilot states including the message. Only after that comparison can each suffix be treated as a fixed schedule with a common starting memory.
+
 ## 9. Assemble the scientific account
 
 The full noise algebra determines which signals can survive exact correction of a complete cell. When the signal is in the algebra for commuting Gaussian dephasing, the least polynomial degree determines how quickly the clock must run. When the signal survives exact finite-cell correction, physical compensation can still impose its own precision requirement, as it does for the transverse qubit on a grid. The global estimators account for localization and unsuccessful trials from the original band.

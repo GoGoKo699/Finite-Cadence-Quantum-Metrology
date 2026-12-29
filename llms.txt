@@ -11,6 +11,7 @@ Authoritative reading route:
 - science/cadence_budget_protocol.md: real polynomial syndrome, exact Ramsey response, paid localization and matched budget sufficiency.
 - science/cadence_budget_converse.md: balanced small-cell Kraus gauge, uniform long-cell bound, adaptive duration split and pathwise elapsed-time converse.
 - science/fast_fixed_separation.md: four-level cubic signal, explicit global fast construction, fixed-clock lower bound, aliases and SQL attainment on identifiable bands.
+- science/menu.md: exact one-message model, preset scan, conditional pilot comparison and the minimax schedule-count crossover. Keep a fixed pilot time and separate physical field feedback from adaptive readout.
 - science/grid_upper.md: exact transverse response, fixed X/Y measurements, classical quadrature processing and deterministic grid budget.
 - science/grid_lower.md: unrecovered physical-channel Choi bound and lower bound for all allowed grid strategies.
 - science/interpretation.md: control, time, memory, correction count and compensation precision.
