@@ -15,7 +15,7 @@ Let the sensor have finite dimension $`\mathstrut{d}`$, known Hermitian signal g
 \mathcal D_\gamma(X)
 &=\sum_j\gamma_j\left(F_jXF_j-\tfrac12\{F_j^2,X\}\right).
 \end{aligned}
-\tag{C1}
+\tag*{(C1)}
 ```
 
 The unknown frequency belongs to the fixed band $`\mathstrut{[-W,W]}`$, where $`\mathstrut{W>0}`$. The rates are fixed throughout the experiment, may be unknown, and obey known bounds $`\mathstrut{0\le\gamma_j\le\Gamma_j\lt \infty}`$. A known additional Hamiltonian drift is assumed physically canceled; an unknown drift is not part of this model.
@@ -26,7 +26,7 @@ Define the known envelope algebra
 \begin{aligned}
 \mathcal A_F=C^*(I,F_1,\ldots,F_m).
 \end{aligned}
-\tag{C2}
+\tag*{(C2)}
 ```
 
 **Constructive theorem.** If $`\mathstrut{G\notin\mathcal A_F}`$, there exist an encoding, a decoder and a sufficiently small $`\mathstrut{\tau>0}`$, all chosen independently of the eventual budget $`\mathstrut{T}`$ and of the actual rates, such that
@@ -37,7 +37,7 @@ Define the known envelope algebra
 \mathbb E_{\omega,\gamma}(\widehat\omega-\omega)^2
 \le \frac{C}{T^2}
 \end{aligned}
-\tag{C3}
+\tag*{(C3)}
 ```
 
 for every $`\mathstrut{T>0}`$, with a fixed constant $`\mathstrut{C}`$. The construction uses one active sensor, a persistent noiseless encoding ancilla of dimension at most $`\mathstrut{d}`$, ideal operations at cell boundaries, and a classical calibrated field $`\mathstrut{-cG}`$ acting physically throughout each cell. The field is constant within each prepared batch and always satisfies $`\mathstrut{|c|\le W}`$. The environment and its noise record are inaccessible.
@@ -56,7 +56,7 @@ Q&=G-\Pi_{\mathcal A_F}G=Q_+-Q_-,\\
 s&=\mathrm{Tr}Q_+=\mathrm{Tr}Q_->0,\\
 \rho_0&=Q_+/s,\qquad \rho_1=Q_-/s.
 \end{aligned}
-\tag{C4}
+\tag*{(C4)}
 ```
 
 The projection preserves adjoints because the algebra is adjoint closed. Thus $`\mathstrut{Q}`$ is Hermitian. The inclusion of $`\mathstrut{I}`$ in the algebra makes $`\mathstrut{Q}`$ traceless, and $`\mathstrut{G\notin\mathcal A_F}`$ makes it nonzero. Its positive and negative parts have orthogonal supports and equal positive trace.
@@ -69,7 +69,7 @@ Purify $`\mathstrut{\rho_0}`$ and $`\mathstrut{\rho_1}`$ using disjoint ancilla 
 =\mathrm{rank}Q_++\mathrm{rank}Q_-
 \le d.
 \end{aligned}
-\tag{C5}
+\tag*{(C5)}
 ```
 
 Disjoint ancilla supports imply $`\mathstrut{\langle0_L|(X\otimes I_A)|1_L\rangle=0}`$ for **every** sensor operator $`\mathstrut{X}`$. For $`\mathstrut{A\in\mathcal A_F}`$, the difference of diagonal matrix elements is $`\mathstrut{\mathrm{Tr}(AQ)/s=0}`$. Consequently
@@ -79,7 +79,7 @@ Disjoint ancilla supports imply $`\mathstrut{\langle0_L|(X\otimes I_A)|1_L\rangl
 V^\dagger(A\otimes I_A)V=\alpha_A I_2
 \qquad(A\in\mathcal A_F).
 \end{aligned}
-\tag{C6}
+\tag*{(C6)}
 ```
 
 Since $`\mathstrut{A^\dagger B\in\mathcal A_F}`$ whenever $`\mathstrut{A,B\in\mathcal A_F}`$, this is the Knill–Laflamme condition for the entire error space $`\mathstrut{\mathcal A_F}`$.
@@ -91,7 +91,7 @@ For completeness, a single decoder can be constructed directly. Choose a basis $
 V^\dagger(E_\alpha^\dagger E_\beta\otimes I_A)V
 =C_{\alpha\beta}I_2.
 \end{aligned}
-\tag{C7}
+\tag*{(C7)}
 ```
 
 Let $`\mathstrut{U^\dagger C U=\mathrm{diag}(\lambda_a)}`$ and define $`\mathstrut{D_a=\sum_\alpha E_\alpha U_{\alpha a}}`$. For each $`\mathstrut{\lambda_a>0}`$, set
@@ -100,7 +100,7 @@ Let $`\mathstrut{U^\dagger C U=\mathrm{diag}(\lambda_a)}`$ and define $`\mathstr
 \begin{aligned}
 W_a=\frac{(D_a\otimes I_A)V}{\sqrt{\lambda_a}}.
 \end{aligned}
-\tag{C8}
+\tag*{(C8)}
 ```
 
 Then $`\mathstrut{W_a^\dagger W_b=\delta_{ab}I_2}`$. Zero-eigenvalue combinations satisfy $`\mathstrut{(D_a\otimes I_A)V=0}`$ and need no recovery branch. Let $`\mathstrut{P_{\rm err}=\sum_{\lambda_a>0}W_aW_a^\dagger}`$. A decoder from the joint physical space to the logical qubit is
@@ -111,7 +111,7 @@ Then $`\mathstrut{W_a^\dagger W_b=\delta_{ab}I_2}`$. Zero-eigenvalue combination
 =\sum_{\lambda_a>0}W_a^\dagger\sigma W_a
 +\mathrm{Tr}[(I-P_{\rm err})\sigma]\,|0\rangle\langle0|.
 \end{aligned}
-\tag{C9}
+\tag*{(C9)}
 ```
 
 This map is completely positive and trace preserving. The first term reverses the mutually orthogonal error isometries; the second gives a trace-preserving extension on their unused complement.
@@ -123,7 +123,7 @@ To verify the universal correction property, expand any Kraus operator $`\mathst
 (K_\mu\otimes I_A)V
 =\sum_{\lambda_a>0}k_{\mu a}\sqrt{\lambda_a}\,W_a.
 \end{aligned}
-\tag{C10}
+\tag*{(C10)}
 ```
 
 The decoder maps its contribution to $`\mathstrut{\sum_a|k_{\mu a}|^2\lambda_a\rho}`$. If the physical channel is trace preserving, summing (C10) over its Kraus operators gives $`\mathstrut{\sum_{\mu,a}|k_{\mu a}|^2\lambda_a=1}`$. Therefore
@@ -134,7 +134,7 @@ The decoder maps its contribution to $`\mathstrut{\sum_a|k_{\mu a}|^2\lambda_a\r
 &=\mathrm{id}_2,\\
 \qquad \mathcal V(\rho)&=V\rho V^\dagger,
 \end{aligned}
-\tag{C11}
+\tag*{(C11)}
 ```
 
 for every channel with Kraus operators in $`\mathstrut{\mathcal A_F}`$. The basis, Gram matrix and decoder depend only on the code and algebra. They do not depend on the rates, their Kraus weights, $`\mathstrut{\tau}`$, the field value, or $`\mathstrut{T}`$.
@@ -152,7 +152,7 @@ dU_\delta(t)
 &-i\sum_jL_jU_\delta(t)\,dW_j(t),
 \qquad U_\delta(0)=I.
 \end{aligned}
-\tag{C12}
+\tag*{(C12)}
 ```
 
 Averaging $`\mathstrut{U_\delta\rho U_\delta^\dagger}`$ gives precisely (C1). At $`\mathstrut{\delta=0}`$, every path unitary belongs to $`\mathstrut{\mathcal A_F}`$: finite products generated by the $`\mathstrut{L_j}`$ lie in the algebra, and its finite-dimensional closure contains their stochastic limits. Hence (C11) corrects the null cell **exactly**, for every $`\mathstrut{\tau>0}`$.
@@ -166,7 +166,7 @@ Define
 \bigl(\mathcal E^{(\tau)}_{\omega,c,\gamma}\otimes\mathrm{id}_A\bigr)
 \circ\mathcal V.
 \end{aligned}
-\tag{C13}
+\tag*{(C13)}
 ```
 
 Then $`\mathstrut{\Lambda_0=\mathrm{id}_2}`$. The Brownian paths are a mathematical representation of the channel, not an observed record available to the estimator. The physical within-cell operation remains exactly the joint channel in (C13), without ancillary control during the cell.
@@ -180,7 +180,7 @@ For a fixed Brownian path, the relative unitary $`\mathstrut{A_\delta(t)=U_0(t)^
 \frac{dA_\delta}{dt}
 =-i\delta\,U_0(t)^\dagger G U_0(t)A_\delta(t).
 \end{aligned}
-\tag{C14}
+\tag*{(C14)}
 ```
 
 The stochastic terms cancel. Differentiating at zero gives
@@ -191,7 +191,7 @@ iU_0(\tau)^\dagger
 \left.\partial_\delta U_\delta(\tau)\right|_0
 =\int_0^\tau U_0(t)^\dagger G U_0(t)\,dt.
 \end{aligned}
-\tag{C15}
+\tag*{(C15)}
 ```
 
 The pathwise derivative has norm at most $`\mathstrut{\tau\|G\|}`$, so averaging and differentiation are justified by this uniform bound. If $`\mathstrut{K_\mu(\delta)}`$ denotes the path Kraus family, with sums interpreted as integrals when necessary, then
@@ -202,7 +202,7 @@ B_\tau
 &=i\sum_\mu K_\mu(0)^\dagger K_\mu'(0)\\
 &=\int_0^\tau e^{t\mathcal D_\gamma^\dagger}(G)\,dt.
 \end{aligned}
-\tag{C16}
+\tag*{(C16)}
 ```
 
 In particular $`\mathstrut{B_\tau=\tau G}`$ when the noise vanishes, fixing the sign convention.
@@ -213,7 +213,7 @@ Let $`\mathstrut{R_\ell}`$ be Kraus operators of the fixed decoder. Exact correc
 \begin{aligned}
 R_\ell(K_\mu(0)\otimes I_A)V=\lambda_{\ell\mu}I_2.
 \end{aligned}
-\tag{C17}
+\tag*{(C17)}
 ```
 
 Differentiating the corrected channel, its left-acting first-order coefficient is
@@ -229,7 +229,7 @@ R_\ell(K_\mu'(0)\otimes I_A)V\\
 &=V^\dagger\sum_\mu
 (K_\mu(0)^\dagger K_\mu'(0)\otimes I_A)V.
 \end{aligned}
-\tag{C18}
+\tag*{(C18)}
 ```
 
 The final equality uses trace preservation of the full decoder, including its extension off the correctable space. Thus
@@ -239,7 +239,7 @@ The final equality uses trace preservation of the full decoder, including its ex
 \Lambda_0'(\rho)&=-i[H_L,\rho],\\
 \qquad H_L&=V^\dagger(B_\tau\otimes I_A)V.
 \end{aligned}
-\tag{C19}
+\tag*{(C19)}
 ```
 
 There is no parameter-dependent recovery in this calculation. Disjoint ancilla supports make $`\mathstrut{H_L}`$ diagonal in the logical basis. Its eigenvalue difference, in logical-zero minus logical-one order, is
@@ -248,7 +248,7 @@ There is no parameter-dependent recovery in this calculation. Disjoint ancilla s
 \begin{aligned}
 b_\tau=\frac{\mathrm{Tr}(QB_\tau)}s.
 \end{aligned}
-\tag{C20}
+\tag*{(C20)}
 ```
 
 ## 5. Positivity of the tangent and uniform rate bounds
@@ -263,7 +263,7 @@ For Hermitian jumps,
 \langle X,\mathcal D_\gamma X\rangle
 &=-\tfrac12\sum_j\|[L_j,X]\|_{\rm HS}^2.
 \end{aligned}
-\tag{C21}
+\tag*{(C21)}
 ```
 
 Therefore $`\mathstrut{\mathcal D_\gamma=\mathcal D_\gamma^\dagger}`$ is self-adjoint and negative semidefinite on operator Hilbert space. It preserves $`\mathstrut{\mathcal A_F}`$; self-adjointness then makes $`\mathstrut{\mathcal A_F^\perp}`$ invariant as well. Define
@@ -272,7 +272,7 @@ Therefore $`\mathstrut{\mathcal D_\gamma=\mathcal D_\gamma^\dagger}`$ is self-ad
 \begin{aligned}
 F_\tau(\mathcal D_\gamma)=\int_0^\tau e^{t\mathcal D_\gamma}\,dt.
 \end{aligned}
-\tag{C22}
+\tag*{(C22)}
 ```
 
 Each of its eigenvalues is $`\mathstrut{\int_0^\tau e^{t\lambda}dt>0}`$ for an eigenvalue $`\mathstrut{\lambda\le0}`$ of the dissipator. Orthogonality of $`\mathstrut{Q}`$ to the algebra now yields
@@ -283,7 +283,7 @@ b_\tau
 =\frac{\langle Q,F_\tau(\mathcal D_\gamma)Q\rangle}{s}
 >0.
 \end{aligned}
-\tag{C23}
+\tag*{(C23)}
 ```
 
 Thus the physical tangent cannot vanish on this fixed code at any finite positive cadence. This local fact alone is not a global estimation theorem; the localization construction below also controls nonlinear response and phase aliases.
@@ -301,7 +301,7 @@ M&=2\sum_j\Gamma_j\|F_j\|^2,
 \tau,&M=0.
 \end{cases}
 \end{aligned}
-\tag{C24}
+\tag*{(C24)}
 ```
 
 The spectrum of every allowed $`\mathstrut{\mathcal D_\gamma}`$ lies in $`\mathstrut{[-M,0]}`$, because the Hilbert–Schmidt operator norm of a commutator with $`\mathstrut{F_j}`$ is at most $`\mathstrut{2\|F_j\|}`$. Therefore
@@ -310,7 +310,7 @@ The spectrum of every allowed $`\mathstrut{\mathcal D_\gamma}`$ lies in $`\maths
 \begin{aligned}
 q\,a_{\min}(\tau)\le b_\tau\le q\tau.
 \end{aligned}
-\tag{C25}
+\tag*{(C25)}
 ```
 
 In particular, $`\mathstrut{M\tau\le1}`$ implies $`\mathstrut{q\tau/2\le b_\tau\le q\tau}`$. These bounds require only the rate bounds, not the actual values. Although the true logical slope is unknown, its sign and a positive lower bound are known.
@@ -325,7 +325,7 @@ Let $`\mathstrut{\mathcal K=-i[G,\cdot]}`$, for which $`\mathstrut{\|\mathcal K\
 \le\tfrac12\delta^2\tau^2\|\mathcal K\|_\diamond^2
 \le2\delta^2\tau^2g^2.
 \end{aligned}
-\tag{C26}
+\tag*{(C26)}
 ```
 
 All intervening semigroups are completely positive and trace preserving for real $`\mathstrut{\delta}`$, so their diamond norms are one. Encoding and decoding are also channels. This argument gives a bound for every real $`\mathstrut{\delta}`$; it is not a formal truncation with an unspecified remainder.
@@ -340,7 +340,7 @@ The unitary logical channel $`\mathstrut{\mathcal U_\delta=\mathrm{Ad}(e^{-i\del
 &\le4n\delta^2\tau^2g^2
 \qquad(n\ge1).
 \end{aligned}
-\tag{C27}
+\tag*{(C27)}
 ```
 
 The second inequality is a telescoping sum of channel products. The corrected channel need not be an exact dephasing channel away from $`\mathstrut{\delta=0}`$; (C27) is enough.
@@ -352,7 +352,7 @@ Prepare $`\mathstrut{|+\rangle=(|0\rangle+|1\rangle)/\sqrt2}`$ and measure the s
 |\mu_n(\delta)-\sin(nb_\tau\delta)|
 \le4n\delta^2\tau^2g^2.
 \end{aligned}
-\tag{C28}
+\tag*{(C28)}
 ```
 
 ## 7. A sign test with one fixed cadence
@@ -364,7 +364,7 @@ Fix
 \beta=\tfrac14,\qquad r=\tfrac34,
 \qquad s_0=\sin(\beta/8)>0.
 \end{aligned}
-\tag{C29}
+\tag*{(C29)}
 ```
 
 Choose $`\mathstrut{\tau>0}`$ once so that
@@ -375,7 +375,7 @@ M\tau\le1,\qquad
 q\tau W\le\beta/2,\qquad
 \frac{4\beta\tau g^2 W}{q}\le s_0/2.
 \end{aligned}
-\tag{C30}
+\tag*{(C30)}
 ```
 
 Every fixed finite model and prior band with $`\mathstrut{q>0}`$ admits such a choice. These conditions do not depend on $`\mathstrut{T}`$ or on the actual rates.
@@ -386,7 +386,7 @@ Suppose the current interval is $`\mathstrut{I=[c-w,c+w]}`$, where $`\mathstrut{
 \begin{aligned}
 n(w)=\left\lfloor\frac{\beta}{q\tau w}\right\rfloor.
 \end{aligned}
-\tag{C31}
+\tag*{(C31)}
 ```
 
 The quantity inside the floor is at least two, so
@@ -395,7 +395,7 @@ The quantity inside the floor is at least two, so
 \begin{aligned}
 \frac{\beta}{2q\tau w}\le n(w)\le\frac{\beta}{q\tau w}.
 \end{aligned}
-\tag{C32}
+\tag*{(C32)}
 ```
 
 For a true point in either outer quarter, $`\mathstrut{w/2\le|\delta|\le w}`$, (C25) and (C32) imply
@@ -404,7 +404,7 @@ For a true point in either outer quarter, $`\mathstrut{w/2\le|\delta|\le w}`$, (
 \begin{aligned}
 \beta/8\le|n(w)b_\tau\delta|\le\beta.
 \end{aligned}
-\tag{C33}
+\tag*{(C33)}
 ```
 
 The ideal mean has the sign of $`\mathstrut{\delta}`$ and magnitude at least $`\mathstrut{s_0}`$. Its error in (C28) is at most $`\mathstrut{4\beta\tau g^2w/q\le s_0/2}`$. Thus
@@ -414,7 +414,7 @@ The ideal mean has the sign of $`\mathstrut{\delta}`$ and magnitude at least $`\
 \mathrm{sgn}(\delta)\,\mu_{n(w)}(\delta)\ge s_0/2
 \qquad(w/2\le|\delta|\le w).
 \end{aligned}
-\tag{C34}
+\tag*{(C34)}
 ```
 
 This conclusion is uniform over the rate family and the entire relevant part of the interval. The measurement does not require knowledge of $`\mathstrut{b_\tau}`$.
@@ -428,7 +428,7 @@ Excluding a true point outside the overlap requires a wrong sign. Hoeffding's on
 \Pr\{\text{truth excluded}\mid\text{truth in current interval}\}
 \le e^{-ms_0^2/8}.
 \end{aligned}
-\tag{C35}
+\tag*{(C35)}
 ```
 
 Every returned interval is nested in its predecessor on every history, including failed histories. Its center remains inside $`\mathstrut{[-W,W]}`$, which establishes the stated field-amplitude bound.
@@ -442,7 +442,7 @@ For a target of $`\mathstrut{K}`$ refinement stages, let $`\mathstrut{w_j=Wr^j}`
 C_{\rm rep}&=\frac{24\log(1/r)}{s_0^2},\\
 m_j&=\left\lceil C_{\rm rep}(K-j+1)\right\rceil.
 \end{aligned}
-\tag{C36}
+\tag*{(C36)}
 ```
 
 Then the conditional probability of exclusion at stage $`\mathstrut{j}`$ is at most $`\mathstrut{p_j=r^{3(K-j+1)}}`$. Return the center of the last interval.
@@ -456,7 +456,7 @@ If there is no exclusion, the error magnitude is at most $`\mathstrut{w_K}`$. If
 &=w_K^2\left(1+4\sum_{k=1}^Kr^k\right)\\
 &\le13w_K^2.
 \end{aligned}
-\tag{C37}
+\tag*{(C37)}
 ```
 
 The early stages are repeated more often because their first errors would be more costly. This weighting prevents a fixed global failure probability from dominating the desired risk.
@@ -469,7 +469,7 @@ The deterministic sensing time used by the $`\mathstrut{K}`$-stage protocol is
 \begin{aligned}
 T_K=\tau\sum_{j=1}^Km_jn_j.
 \end{aligned}
-\tag{C38}
+\tag*{(C38)}
 ```
 
 All trials, their noisy cells, and their failures appear in this sum. Since $`\mathstrut{m_j\le(C_{\rm rep}+1)(K-j+1)}`$, (C32) gives
@@ -482,7 +482,7 @@ T_K
 &\le\frac{B}{w_K},\\
 B&=\frac{\beta(C_{\rm rep}+1)}q\frac{r}{(1-r)^2}.
 \end{aligned}
-\tag{C39}
+\tag*{(C39)}
 ```
 
 The last step uses $`\mathstrut{w_{j-1}=w_Kr^{-(K-j+1)}}`$ and $`\mathstrut{\sum_{k\ge1}kr^k=r/(1-r)^2}`$.
@@ -498,7 +498,7 @@ K(T)=
 &T\ge B/W.
 \end{cases}
 \end{aligned}
-\tag{C40}
+\tag*{(C40)}
 ```
 
 For $`\mathstrut{K=0}`$, return the initial midpoint and use no sensing time. In the second branch, $`\mathstrut{B/T\le w_K\lt B/(rT)}`$, so (C39) ensures $`\mathstrut{T_K\le T}`$ on every history. Combining with (C37) gives $`\mathstrut{13B^2/(r^2T^2)}`$. For the first branch, $`\mathstrut{W^2\le B^2/T^2}`$, which supplies the same all-budget upper bound after enlarging the constant if necessary.
@@ -510,7 +510,7 @@ The quantum code, decoder, ancilla dimension, preparation and final measurement 
 \sum_{j=1}^Km_j
 \le(C_{\rm rep}+1)\frac{K(K+1)}2=O((\log T)^2).
 \end{aligned}
-\tag{C41}
+\tag*{(C41)}
 ```
 
 There are at most $`\mathstrut{K=O(\log T)}`$ field settings and at most $`\mathstrut{T/\tau}`$ recovery cells. The compensation's digital specification can become more accurate with $`\mathstrut{T}`$; the present theorem does not assume a fixed finite set of physical field values. The grid theorem addresses that additional restriction in its stated qubit setting.
@@ -525,7 +525,7 @@ Let $`\mathstrut{\nu=\lambda_{\max}(G)-\lambda_{\min}(G)>0}`$. A scalar shift of
 -\mathcal E^{(\tau)}_{\omega',c,\gamma}\|_\diamond
 \le\tau\nu|\omega-\omega'|.
 \end{aligned}
-\tag{C42}
+\tag*{(C42)}
 ```
 
 Treat the complete classical history and quantum memory as the state of an adaptive protocol. Boundary instruments and the rule assigning $`\mathstrut{c}`$ from that history are parameter-independent maps. Replacing the cells one at a time in the two experiments yields the hybrid bound
@@ -535,7 +535,7 @@ Treat the complete classical history and quantum memory as the state of an adapt
 \|\rho_\omega^{\rm out}-\rho_{\omega'}^{\rm out}\|_1
 \le T\nu|\omega-\omega'|.
 \end{aligned}
-\tag{C43}
+\tag*{(C43)}
 ```
 
 This bound includes ancillary systems, all retained outcomes and classical adaptation. Stopping before the budget is spent can be padded with parameter-independent idle operations.
@@ -547,7 +547,7 @@ Choose two frequencies separated by $`\mathstrut{\varepsilon=\min\{2W,1/(\nu T)\
 \frac{\varepsilon^2}{16}
 =\min\!\left\{\frac{W^2}{4},\frac1{16\nu^2T^2}\right\}.
 \end{aligned}
-\tag{C44}
+\tag*{(C44)}
 ```
 
 It applies at any fixed allowed rate realization and hence also to the nuisance-rate minimax problem. Together with (C3), it establishes the asymptotic $`\mathstrut{\Theta(T^{-2})}`$ risk of the permitted model.

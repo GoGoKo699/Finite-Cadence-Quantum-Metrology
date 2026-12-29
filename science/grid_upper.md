@@ -11,7 +11,7 @@ Only one sensor qubit evolves under
 &\dot\rho=-i[(\omega-c)Z/2,\rho]+\gamma(X\rho X-\rho),\\
 &\qquad \omega\in[-W,W].
 \end{aligned}
-\tag{U1}
+\tag*{(U1)}
 ```
 
 The fixed rate $`\mathstrut{\gamma>0}`$ and the noise axis are known. One noiseless ancilla qubit and ideal operations at boundaries separated by a fixed $`\mathstrut{\tau>0}`$ are available. The physical field $`\mathstrut{-cZ/2}`$ acts throughout a cell. In this construction it is held constant throughout each independently prepared batch.
@@ -26,7 +26,7 @@ Under the fixed small-band conditions given below, there is a constant $`\mathst
 \mathbb E_\omega(\widehat\omega-\omega)^2
 \le C\left(T^{-2}+\frac{\tau\Delta^2}{T}\right).
 \end{aligned}
-\tag{U2}
+\tag*{(U2)}
 ```
 
 Every prepared batch, both measurement settings and all failures are charged. Preparation, parity recovery and the two final quantum measurements are fixed. Only the physical grid value and the classical processing of the data depend on the current interval.
@@ -43,7 +43,7 @@ The Poisson-jump representation of (U1) has rate $`\mathstrut{\gamma}`$. A jump 
 \begin{aligned}
 &S=\int_0^\tau(-1)^{N_\gamma(t)}\,dt.
 \end{aligned}
-\tag{U3}
+\tag*{(U3)}
 ```
 
 No jump time is observed. This representation is used only to compute the channel. Each corrected cell starts in the even code sector, and independent Markov increments make the cell channels compose.
@@ -56,7 +56,7 @@ Introduce dimensionless variables
 &\quad \lambda=\gamma\tau,\quad w_0=\tau W,
 \quad h_0=\tau\Delta_0.
 \end{aligned}
-\tag{U4}
+\tag*{(U4)}
 ```
 
 The corrected channel fixes populations and multiplies the logical $`\mathstrut{01}`$ coherence by
@@ -66,7 +66,7 @@ The corrected channel fixes populations and multiplies the logical $`\mathstrut{
 f(z)&=\mathbb E e^{-izR},\qquad z=x-u,\\
 R&=\int_0^1(-1)^{N_\lambda(t)}\,dt\in[-1,1].
 \end{aligned}
-\tag{U5}
+\tag*{(U5)}
 ```
 
 For example, its exact closed form is
@@ -77,7 +77,7 @@ For example, its exact closed form is
 \left[\cosh k+(\lambda-iz)\frac{\sinh k}{k}\right],\\
 &\qquad k=\sqrt{\lambda^2-z^2},
 \end{aligned}
-\tag{U6}
+\tag*{(U6)}
 ```
 
 with $`\mathstrut{\sinh k/k=1}`$ at $`\mathstrut{k=0}`$. The expression is independent of the square-root branch. Equivalently,
@@ -91,7 +91,7 @@ with $`\mathstrut{\sinh k/k=1}`$ at $`\mathstrut{k=0}`$. The expression is indep
 \end{pmatrix}
 \begin{pmatrix}1\\0\end{pmatrix}.
 \end{aligned}
-\tag{U7}
+\tag*{(U7)}
 ```
 
 This follows from the two-state telegraph evolution. No small-$`\mathstrut{\tau}`$ approximation enters the response used by the estimator.
@@ -105,7 +105,7 @@ Let
 &a=\mathbb ER=\frac{1-e^{-2\lambda}}{2\lambda}>0,
 \qquad v=\mathrm{Var}(R)\le1.
 \end{aligned}
-\tag{U8}
+\tag*{(U8)}
 ```
 
 The formulas below have the continuous zero-noise limit $`\mathstrut{a=1}`$, although the matching grid lower bound requires positive noise. Set $`\mathstrut{g(z)=e^{iaz}f(z)}`$. Since $`\mathstrut{\mathbb E(R-a)=0}`$,
@@ -115,7 +115,7 @@ The formulas below have the continuous zero-noise limit $`\mathstrut{a=1}`$, alt
 &|g(z)-1|\le vz^2/2,
 \qquad |g'(z)|\le v|z|.
 \end{aligned}
-\tag{U9}
+\tag*{(U9)}
 ```
 
 The first inequality uses $`\mathstrut{|e^{-it}-1+it|\le t^2/2}`$. For the second, subtract the zero expectation of $`\mathstrut{-i(R-a)}`$ from the derivative and use $`\mathstrut{|e^{-it}-1|\le|t|}`$.
@@ -126,7 +126,7 @@ Choose
 \begin{aligned}
 &D=\min\{1/2,a/4\}.
 \end{aligned}
-\tag{U10}
+\tag*{(U10)}
 ```
 
 For $`\mathstrut{|z|\le D}`$, $`\mathstrut{|g(z)|\ge1-vz^2/2\ge7/8}`$, so $`\mathstrut{f}`$ has a continuous phase
@@ -135,7 +135,7 @@ For $`\mathstrut{|z|\le D}`$, $`\mathstrut{|g(z)|\ge1-vz^2/2\ge7/8}`$, so $`\mat
 \begin{aligned}
 &f(z)=|f(z)|e^{-i\phi(z)},\qquad \phi(0)=0.
 \end{aligned}
-\tag{U11}
+\tag*{(U11)}
 ```
 
 Moreover,
@@ -148,7 +148,7 @@ Moreover,
 \frac a2&\le\phi'(z)\le2a,\qquad
 |f(z)|\ge e^{-z^2}.
 \end{aligned}
-\tag{U12}
+\tag*{(U12)}
 ```
 
 For the phase estimate, the displayed fraction is at most $`\mathstrut{(a/4)/(7/8)=2a/7}`$. For the visibility estimate, use $`\mathstrut{-\log(1-vz^2/2)\le z^2}`$ on this range. These are exact finite-cell bounds, uniform on the entire indicated interval.
@@ -161,7 +161,7 @@ Fix
 \begin{aligned}
 &\kappa=\tfrac1{16},\qquad r=\tfrac34.
 \end{aligned}
-\tag{U13}
+\tag*{(U13)}
 ```
 
 Require the fixed constants $`\mathstrut{w_0,h_0}`$ to satisfy
@@ -172,7 +172,7 @@ Require the fixed constants $`\mathstrut{w_0,h_0}`$ to satisfy
 w_0+h_0^2\le\kappa/2,\qquad
 w_0\le1/4.
 \end{aligned}
-\tag{U14}
+\tag*{(U14)}
 ```
 
 For any fixed finite $`\mathstrut{\gamma,W,\Delta_0}`$, these hold after choosing $`\mathstrut{\tau>0}`$ sufficiently small once. Conversely, for a supplied $`\mathstrut{\tau}`$, they specify a permitted nonshrinking band and maximum mesh. The theorem does not infer global identifiability on an arbitrary larger band at that supplied cadence.
@@ -187,7 +187,7 @@ Suppose the current dimensionless interval is $`\mathstrut{I=[q-w,q+w]}`$, with 
 \begin{aligned}
 &n=\left\lfloor\frac{\kappa}{w+h^2}\right\rfloor.
 \end{aligned}
-\tag{U15}
+\tag*{(U15)}
 ```
 
 Condition (U14) gives
@@ -197,7 +197,7 @@ Condition (U14) gives
 &\frac{\kappa}{2(w+h^2)}\le n\le\frac{\kappa}{w+h^2},
 \qquad n\ge1.
 \end{aligned}
-\tag{U16}
+\tag*{(U16)}
 ```
 
 For each trial prepare $`\mathstrut{|+_L\rangle=(|00\rangle+|11\rangle)/\sqrt2}`$ and run $`\mathstrut{n}`$ corrected cells with the same grid field $`\mathstrut{u}`$. In one independent set of $`\mathstrut{m}`$ trials measure the fixed logical $`\mathstrut{X}`$; in another set of $`\mathstrut{m}`$ trials measure the fixed logical $`\mathstrut{Y}`$. Physical realizations are the fixed observables $`\mathstrut{X_SX_A}`$ and $`\mathstrut{Y_SX_A}`$ on the final code space.
@@ -209,7 +209,7 @@ Writing $`\mathstrut{e=x-q}`$, their means are
 \mathbb EX&=|f(d+e)|^n\cos(n\phi(d+e)),\\
 \mathbb EY&=|f(d+e)|^n\sin(n\phi(d+e)).
 \end{aligned}
-\tag{U17}
+\tag*{(U17)}
 ```
 
 The known rate and exact response determine the reference phase $`\mathstrut{\theta=n\phi(d)}`$. Compute it classically and form
@@ -218,7 +218,7 @@ The known rate and exact response determine the reference phase $`\mathstrut{\th
 \begin{aligned}
 &\widehat\mu=\cos\theta\,\overline Y-\sin\theta\,\overline X.
 \end{aligned}
-\tag{U18}
+\tag*{(U18)}
 ```
 
 Its expectation is
@@ -228,7 +228,7 @@ Its expectation is
 &\mu(e)=|f(d+e)|^n
 \sin\!\left(n[\phi(d+e)-\phi(d)]\right).
 \end{aligned}
-\tag{U19}
+\tag*{(U19)}
 ```
 
 The rotated expression is a classical statistic of two fixed quantum measurements. It does not require an adjustable quantum readout phase.
@@ -242,7 +242,7 @@ n(d+e)^2
 &\le\kappa\frac{(w+h/2)^2}{w+h^2}
 \le\kappa(2w+1/2)\le\kappa.
 \end{aligned}
-\tag{U20}
+\tag*{(U20)}
 ```
 
 The middle estimate uses $`\mathstrut{(w+h/2)^2\le2w^2+h^2/2}`$ and $`\mathstrut{w\le1/4}`$. By (U12), the phase difference in (U19) has the sign of $`\mathstrut{e}`$ and magnitude at most $`\mathstrut{2an|e|\le2\kappa}`$. If $`\mathstrut{|e|\ge w/2}`$, its magnitude is at least $`\mathstrut{anw/4}`$. Since $`\mathstrut{2\kappa\lt \pi/2}`$ and $`\mathstrut{\sin t\ge2t/\pi}`$ for $`\mathstrut{0\le t\le\pi/2}`$,
@@ -254,7 +254,7 @@ The middle estimate uses $`\mathstrut{(w+h/2)^2\le2w^2+h^2/2}`$ and $`\mathstrut
 A=\frac{ae^{-\kappa}}{2\pi}>0,\\
 &\qquad w/2\le|e|\le w.
 \end{aligned}
-\tag{U21}
+\tag*{(U21)}
 ```
 
 This uniform outer-quarter margin controls a whole interval, rather than only an infinitesimal neighborhood of a selected point.
@@ -269,7 +269,7 @@ The $`\mathstrut{2m}`$ observations in (U18) are independent. Their weights have
 +m\left(\frac{2\sin\theta}{m}\right)^2
 =\frac4m.
 \end{aligned}
-\tag{U22}
+\tag*{(U22)}
 ```
 
 Hoeffding's one-sided bound is therefore
@@ -278,7 +278,7 @@ Hoeffding's one-sided bound is therefore
 \begin{aligned}
 &\Pr\{\widehat\mu-\mu\le-t\}\le e^{-mt^2/2},
 \end{aligned}
-\tag{U23}
+\tag*{(U23)}
 ```
 
 with the analogous upper-tail inequality. Although its exponent has the same form as a single-quadrature bound, it costs **two** sets of $`\mathstrut{m}`$ independently prepared batches.
@@ -290,7 +290,7 @@ For a nonnegative statistic retain $`\mathstrut{[q-w/2,q+w]}`$; for a negative o
 &\Pr\{\text{truth excluded at this stage}\mid x\in I\}
 \le\exp(-m A^2n^2w^2/2).
 \end{aligned}
-\tag{U24}
+\tag*{(U24)}
 ```
 
 All later intervals remain nested, including after a wrong sign. The covering assumption continues to supply a grid point near every possible subsequent center.
@@ -306,7 +306,7 @@ m_j&=\left\lceil
 \frac{C_0(K-j+1)}{n_j^2w_{j-1}^2}
 \right\rceil.
 \end{aligned}
-\tag{U25}
+\tag*{(U25)}
 ```
 
 The conditional exclusion probability at stage $`\mathstrut{j}`$ is then at most $`\mathstrut{r^{3(K-j+1)}}`$. Return the final interval midpoint. On no exclusion its error is at most $`\mathstrut{w_K}`$; after a first exclusion at stage $`\mathstrut{j}`$, its distance from the truth remains at most $`\mathstrut{2w_{j-1}}`$ by nesting. Consequently
@@ -318,7 +318,7 @@ The conditional exclusion probability at stage $`\mathstrut{j}`$ is then at most
 w_{j-1}^2r^{3(K-j+1)}\\
 &\le13w_K^2.
 \end{aligned}
-\tag{U26}
+\tag*{(U26)}
 ```
 
 This is the same weighted first-failure argument used in the continuous-field construction. The stage margin here is different: it becomes proportional to $`\mathstrut{nw}`$ when the grid prevents an exact physical lock.
@@ -331,7 +331,7 @@ The exact number of consumed cells is
 \begin{aligned}
 &N_K=2\sum_{j=1}^Km_jn_j.
 \end{aligned}
-\tag{U27}
+\tag*{(U27)}
 ```
 
 Let $`\mathstrut{k=K-j+1}`$ and $`\mathstrut{w=w_{j-1}}`$. Using (U16) and the ceiling in (U25),
@@ -346,7 +346,7 @@ Let $`\mathstrut{k=K-j+1}`$ and $`\mathstrut{w=w_{j-1}}`$. Using (U16) and the c
 &\le C_1k\left(\frac1w+\frac{h^2}{w^2}\right),\\
 C_1&=2\kappa+4C_0/\kappa.
 \end{aligned}
-\tag{U28}
+\tag*{(U28)}
 ```
 
 The geometric sums give
@@ -358,7 +358,7 @@ C_2&=C_1\max\!\left\{\frac r{(1-r)^2},
 \frac{r^2}{(1-r^2)^2}\right\}
 =C_1\max\{12,144/49\}>1.
 \end{aligned}
-\tag{U29}
+\tag*{(U29)}
 ```
 
 There is no omitted logarithmic factor: $`\mathstrut{w_{j-1}=w_Kr^{-k}}`$ turns the two sums into $`\mathstrut{\sum kr^k}`$ and $`\mathstrut{\sum kr^{2k}}`$, respectively.
@@ -372,7 +372,7 @@ For $`\mathstrut{N\ge1}`$, define the positive root
 &w_*=
 \frac{C_2+\sqrt{C_2^2+4NC_2h^2}}{2N}.
 \end{aligned}
-\tag{U30}
+\tag*{(U30)}
 ```
 
 It satisfies $`\mathstrut{C_2(1/w_*+h^2/w_*^2)=N}`$. If $`\mathstrut{w_*>w_0}`$, set $`\mathstrut{K=0}`$ and return the initial midpoint. Otherwise choose
@@ -383,7 +383,7 @@ It satisfies $`\mathstrut{C_2(1/w_*+h^2/w_*^2)=N}`$. If $`\mathstrut{w_*>w_0}`$,
 \frac{\log(w_0/w_*)}{\log(1/r)}
 \right\rfloor.
 \end{aligned}
-\tag{U31}
+\tag*{(U31)}
 ```
 
 Then $`\mathstrut{w_*\le w_K\lt w_*/r}`$, and the monotonicity of the cost bound in (U29) gives $`\mathstrut{N_K\le N}`$ on every history.
@@ -394,7 +394,7 @@ Since
 \begin{aligned}
 &w_*\le\frac{C_2}{N}+\sqrt{C_2}\frac{h}{\sqrt N},
 \end{aligned}
-\tag{U32}
+\tag*{(U32)}
 ```
 
 equation (U26) implies
@@ -405,7 +405,7 @@ equation (U26) implies
 \le C_3\left(N^{-2}+\frac{h^2}{N}\right),\\
 &\qquad C_3=\frac{26C_2^2}{r^2}.
 \end{aligned}
-\tag{U33}
+\tag*{(U33)}
 ```
 
 If $`\mathstrut{w_*>w_0}`$, the initial-midpoint risk is at most $`\mathstrut{w_0^2\lt w_*^2}`$, so the same constant works. If $`\mathstrut{N=0}`$, use that midpoint without sensing. No asymptotic inversion of an uncharged or random cost is needed.
@@ -418,7 +418,7 @@ For $`\mathstrut{T\ge\tau}`$, $`\mathstrut{N=\lfloor T/\tau\rfloor\ge T/(2\tau)}
 \le C_3\left(\frac4{T^2}+
 \frac{2\tau\Delta^2}{T}\right).
 \end{aligned}
-\tag{U34}
+\tag*{(U34)}
 ```
 
 For $`\mathstrut{0\lt T\lt \tau}`$, the trivial risk $`\mathstrut{W^2}`$ is bounded by $`\mathstrut{W^2\tau^2/T^2}`$. Thus (U2) holds for all $`\mathstrut{T>0}`$, for example with $`\mathstrut{C=\max\{4C_3,W^2\tau^2\}}`$.

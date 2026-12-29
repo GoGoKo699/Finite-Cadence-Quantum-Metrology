@@ -21,7 +21,7 @@ In a four-dimensional sensor, take
 L&=\mathrm{diag}(-3,-1,1,3),\\
 G&=L^3=\mathrm{diag}(-27,-1,1,27).
 \end{aligned}
-\tag{F1}
+\tag*{(F1)}
 ```
 
 The physical generator at residual frequency $`\mathstrut{\delta=\omega-c}`$ is
@@ -53,7 +53,7 @@ V|0\rangle&=\frac{\sqrt3}{2}|2\rangle+\frac12|4\rangle,
 \\
 V|1\rangle&=\frac12|1\rangle+\frac{\sqrt3}{2}|3\rangle.
 \end{aligned}
-\tag{F2}
+\tag*{(F2)}
 ```
 
 The supports of these two codewords are disjoint in the eigenbasis of
@@ -75,7 +75,7 @@ V^\dagger LV&=0,\\
 V^\dagger L^2V&=3I_2,\\
 V^\dagger GV&=6Z.
 \end{aligned}
-\tag{F3}
+\tag*{(F3)}
 ```
 
 The first two identities give the Knill–Laflamme conditions for the
@@ -99,7 +99,7 @@ The two Kraus operators
 \begin{aligned}
 R_0&=V^\dagger,\qquad R_1=\frac1{\sqrt3}V^\dagger L
 \end{aligned}
-\tag{F4}
+\tag*{(F4)}
 ```
 
 therefore define a trace-preserving decoder
@@ -122,7 +122,7 @@ vanishes because $`\mathstrut{R_1V=0}`$, leaving
 \left.\partial_h\Lambda_{\delta,h}\right|_{h=0}
 &=-i[6\delta Z,\cdot].
 \end{aligned}
-\tag{F5}
+\tag*{(F5)}
 ```
 
 This is a first-order correction statement. It is not an exact
@@ -164,7 +164,7 @@ one obtains the uniform bound
 &\le C_Wh^2,
 \qquad |\delta|\le W.
 \end{aligned}
-\tag{F6}
+\tag*{(F6)}
 ```
 
 Both maps are channels, so telescoping $`\mathstrut{n}`$ repeated cells gives
@@ -174,7 +174,7 @@ Both maps are channels, so telescoping $`\mathstrut{n}`$ repeated cells gives
 \|\Lambda_{\delta,h}^{n}-\mathcal U_{\delta,h}^{n}\|_\diamond
 &\le nC_Wh^2.
 \end{aligned}
-\tag{F7}
+\tag*{(F7)}
 ```
 
 Starting from logical $`\mathstrut{|+\rangle}`$ and measuring logical $`\mathstrut{Y}`$ after the
@@ -192,7 +192,7 @@ s_0=\sin(\beta/4)>0,
 \\
 A&=\frac{24\log(1/r)}{s_0^2}.
 \end{aligned}
-\tag{F8}
+\tag*{(F8)}
 ```
 
 For a chosen number of stages $`\mathstrut{K\ge1}`$, set
@@ -203,7 +203,7 @@ w_j&=Wr^j,\\
 h_K&=\min\!\left\{\frac{\beta}{24W},
 \frac{6s_0w_K}{\beta C_W}\right\}.
 \end{aligned}
-\tag{F9}
+\tag*{(F9)}
 ```
 
 This cadence is constant during the whole run, but it depends on the
@@ -220,7 +220,7 @@ n_j&=\left\lfloor\frac{\beta}{12h_Kw_{j-1}}\right\rfloor,
 \\
 m_j&=\left\lceil A(K-j+1)\right\rceil.
 \end{aligned}
-\tag{F10}
+\tag*{(F10)}
 ```
 
 Repeat $`\mathstrut{m_j}`$ independent preparations of logical $`\mathstrut{|+\rangle}`$, each with
@@ -253,7 +253,7 @@ the floor in (F10) is at least two. Hence
 \frac{\beta}{24h_Kw_{j-1}}
 &\le n_j\le\frac{\beta}{12h_Kw_{j-1}}.
 \end{aligned}
-\tag{F11}
+\tag*{(F11)}
 ```
 
 If $`\mathstrut{|\delta|\ge w_{j-1}/2}`$, the magnitude of the ideal phase lies between
@@ -267,7 +267,7 @@ n_jC_Wh_K^2
 \le\frac{s_0w_K}{2w_{j-1}}
 \le\frac{s_0}{2}.
 \end{aligned}
-\tag{F12}
+\tag*{(F12)}
 ```
 
 Thus the **actual** noisy measurement mean has the correct sign and
@@ -282,7 +282,7 @@ exclusion probability
 p_j&\le\exp(-m_js_0^2/8)
 \le r^{3(K-j+1)}.
 \end{aligned}
-\tag{F13}
+\tag*{(F13)}
 ```
 
 The approximation (F6) is required only on histories before their first
@@ -305,7 +305,7 @@ $`\mathstrut{2w_{j-1}}`$. Using (F13), with $`\mathstrut{\ell=K-j+1}`$, gives
 &=w_K^2\left(1+4\sum_{\ell=1}^Kr^\ell\right)\\
 &\le13w_K^2.
 \end{aligned}
-\tag{F14}
+\tag*{(F14)}
 ```
 
 This uses conditional bounds, so no independence between adaptive
@@ -329,7 +329,7 @@ Since $`\mathstrut{m_j\le(A+1)(K-j+1)}`$ and (F11) bounds $`\mathstrut{n_j}`$,
 T_K&\le\frac{C_T}{w_K},\\
 C_T&=\frac{\beta(A+1)}{12}\frac{r}{(1-r)^2}.
 \end{aligned}
-\tag{F15}
+\tag*{(F15)}
 ```
 
 For a supplied budget $`\mathstrut{T}`$, choose
@@ -342,7 +342,7 @@ K(T)&=
 \left\lfloor\log_{1/r}(WT/C_T)\right\rfloor,&T\ge C_T/W.
 \end{cases}
 \end{aligned}
-\tag{F16}
+\tag*{(F16)}
 ```
 
 At $`\mathstrut{K=0}`$, perform no experiment and return zero. Otherwise
@@ -355,7 +355,7 @@ constant-risk small-budget case included, therefore prove
 R_T^{\mathrm{fast}}&\le
 \frac{13C_T^2}{r^2T^2}.
 \end{aligned}
-\tag{F17}
+\tag*{(F17)}
 ```
 
 The constant is loose and the protocol is not optimized for efficiency;
@@ -404,7 +404,7 @@ eigenbasis, giving the exact channel
 &=\exp\!\left[-\frac\tau2(l_j-l_k)^2
 -i\delta\tau(g_j-g_k)\right]|j\rangle\langle k|.
 \end{aligned}
-\tag{F18}
+\tag*{(F18)}
 ```
 
 The normalized Choi matrix lives on the four-dimensional maximally
@@ -418,7 +418,7 @@ J_\delta&=\frac14D_\delta R_\tau D_\delta^\dagger,
 \\
 (R_\tau)_{jk}&=e^{-\tau(l_j-l_k)^2/2}.
 \end{aligned}
-\tag{F19}
+\tag*{(F19)}
 ```
 
 The Gaussian kernel $`\mathstrut{R_\tau}`$ is strictly positive definite for
@@ -442,7 +442,7 @@ M_\tau&:=\widehat I(\mathcal E_\delta^{(\tau)})\\
 \left([Q,R_\tau]R_\tau^{-1}[Q,R_\tau]^\dagger\right)_{jj}
 \lt \infty.
 \end{aligned}
-\tag{F20}
+\tag*{(F20)}
 ```
 
 For clarity, the product inside the Choi formula is
@@ -461,7 +461,7 @@ R_T^{\mathrm{fixed}}
 &\ge\frac{1}{\lfloor T/\tau\rfloor M_\tau+\pi^2/W^2}
 =\Omega(T^{-1}).
 \end{aligned}
-\tag{F21}
+\tag*{(F21)}
 ```
 
 In this commuting example, compensation contributes only a known
@@ -473,7 +473,7 @@ boundary unitary:
 &=\mathrm{Ad}_{e^{ic\tau G}}\circ
 \mathcal E_\omega^{(\tau)}.
 \end{aligned}
-\tag{F22}
+\tag*{(F22)}
 ```
 
 Unlimited analog field resolution cannot change the fixed-clock
@@ -490,7 +490,7 @@ in (F18) are nonzero, the fundamental frequency alias period is exactly
 \begin{aligned}
 P_\tau&=\frac\pi\tau.
 \end{aligned}
-\tag{F23}
+\tag*{(F23)}
 ```
 
 Two frequencies differing by $`\mathstrut{P_\tau}`$ produce identical cell channels
@@ -506,7 +506,7 @@ Now let the parameter lie in a fixed closed interval $`\mathstrut{I}`$ of length
 \begin{aligned}
 0&\lt \ell\lt P_\tau.
 \end{aligned}
-\tag{F24}
+\tag*{(F24)}
 ```
 
 Prepare $`\mathstrut{(|2\rangle+|3\rangle)/\sqrt2}`$ before each single cell and use
@@ -520,7 +520,7 @@ $`\mathstrut{i|2\rangle\langle3|-i|3\rangle\langle2|}`$. Their exact means are
 \\
 \nu&=e^{-2\tau}>0.
 \end{aligned}
-\tag{F25}
+\tag*{(F25)}
 ```
 
 For $`\mathstrut{x,y\in I}`$, the chord length and the monotonicity of $`\mathstrut{\sin u/u}`$
@@ -533,7 +533,7 @@ on $`\mathstrut{(0,\pi)}`$ give
 \ge k_I|x-y|,\\
 k_I&=\frac{2\nu\sin(\tau\ell)}\ell>0.
 \end{aligned}
-\tag{F26}
+\tag*{(F26)}
 ```
 
 For $`\mathstrut{N\ge2}`$, allocate $`\mathstrut{\lfloor N/2\rfloor}`$ independent cells to one
@@ -555,7 +555,7 @@ $`\mathstrut{\|\mu(\widehat\omega)-\mu(\omega)\|_2 \le2\|\widehat\mu-\mu(\omega)
 \mathbb E_\omega(\widehat\omega-\omega)^2
 &\le\frac{24}{k_I^2N}=O(T^{-1}).
 \end{aligned}
-\tag{F27}
+\tag*{(F27)}
 ```
 
 The version of (F21) with prior half-width $`\mathstrut{\ell/2}`$ supplies the matching
