@@ -2,6 +2,8 @@
 
 [Repository overview](../README.md) · [Physical interpretation](interpretation.md)
 
+The [monitored qubit theorem](detector_bound.md) has a separate access model and a local Fisher information objective. The global statements below exclude jump records.
+
 ## The question
 
 Infinitesimal error correction probes which Hamiltonian components survive the leading error operators. A correction interval of positive duration contains trajectories with arbitrarily many jumps. Their products can generate a larger error algebra. We ask whether adaptive physical compensation can retain a global Heisenberg error law at one fixed correction rate, and when every strategy at that rate must fail to do so.
@@ -165,6 +167,6 @@ on the fixed small band specified there. The constraint covers all data dependen
 
 The [related-work account](../references/RELATED_WORK.md) credits algebraic QEC, fast HNLS, local channel-metrology criteria, RLD chain rules, exact transverse responses and earlier adaptive-estimation ideas. The present claims use these inputs with the exact physical cell and a complete global budget argument.
 
-The model does not include imperfect recovery, a noisy ancilla, uncertain signal direction, unknown calibration bias, non-Hermitian jumps, non-Markovian memory, access to a detected jump record, subcell pulse sequences or a quantum-coherent compensation register. Continuous real-valued compensation is an explicit resource in the first theorem; its finite resolution is analyzed separately in the grid witness.
+The global model does not include imperfect recovery, a noisy ancilla, uncertain signal direction, unknown calibration bias, non-Hermitian jumps, non-Markovian memory, access to a detected jump record, subcell pulse sequences or a quantum-coherent compensation register. Continuous real-valued compensation is an explicit resource in the first theorem; its finite resolution is analyzed separately in the grid witness.
 
 The [verification suite](../verification/README.md) checks selected finite instances. It does not establish the universal trajectory-support, asymptotic minimax or infinite-horizon claims by sampling.

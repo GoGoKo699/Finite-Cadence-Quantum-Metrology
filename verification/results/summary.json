@@ -122,6 +122,16 @@
           "far_over_union_bound": 0.47638117091242094
         }
       }
+    },
+    {
+      "script": "check_detector.py",
+      "status": "pass",
+      "summary": {
+        "cells": 20,
+        "max_drift_over_h": 2.0122792321330962e-16,
+        "max_squared_tangent_norm": 0.23487266016347516,
+        "min_wrong_drift_over_h_live_start": 0.2162453491601113
+      }
     }
   ],
   "status": "pass"
