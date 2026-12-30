@@ -26,7 +26,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:
-      CAPTURE_REVISION: '475547f5e5922d321578ed6ce39ab7c691d15e93'
+      CAPTURE_REVISION: '6595f3b619b9b87ec343e68733fd0d79ec9421b0'
       PROOF_PAGE: 'science/detector_bound.md'
     steps:
       - name: Check out validation helper source
@@ -76,6 +76,29 @@ jobs:
               exit "$status"
             fi
           }
+      - name: Inspect opening paragraphs before scrolling
+        run: |
+          export NODE_PATH="$RUNNER_TEMP/math-runtime/node_modules"
+          node <<'JS'
+          const {chromium}=require('playwright');
+          (async()=>{
+            const browser=await chromium.launch();
+            try {
+              for(const width of [760,1440]) {
+                const page=await browser.newPage({viewport:{width,height:1600}});
+                for(const doc of ['MILESTONES','NIELSEN_CHUANG_BRIDGE']) {
+                  const base='https://github.com/GoGoKo699/Finite-Cadence-Quantum-Metrology/blob/';
+                  await page.goto(base+process.env.CAPTURE_REVISION+'/learning/'+doc+'.md',{waitUntil:'domcontentloaded'});
+                  await page.locator('article h1').first().waitFor({timeout:25000});
+                  await page.evaluate(()=>document.fonts.ready);
+                  await page.waitForTimeout(1200);
+                  await page.screenshot({path:process.env.RUNNER_TEMP+'/opening-'+doc+'-'+width+'.png'});
+                }
+                await page.close();
+              }
+            } finally { await browser.close(); }
+          })();
+          JS
       - name: Retain actual captures and comparison reports
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
@@ -84,5 +107,6 @@ jobs:
           path: |
             ${{ runner.temp }}/hosted-math
             ${{ runner.temp }}/hosted-math-first
+            ${{ runner.temp }}/opening-*.png
           if-no-files-found: error
           retention-days: 14
