@@ -1,6 +1,12 @@
 # Finite-Cadence Quantum Metrology
 
-**When can a finite-rate correction clock preserve Heisenberg precision, and how many cells does it take?** The project studies exact noisy sensing between boundary operations and measures precision by worst-case mean-square frequency error.
+**When can a finite-rate correction clock preserve Heisenberg precision, and how many cells does it take?** The main results measure precision by worst-case mean-square frequency error. A separate monitored model asks how much local information each intervention can buy.
+
+## A delayed detector changes the intervention budget
+
+A qubit accumulates Z phase while unit-rate Poisson Z flips act. The first live hit is reported one unit later, when the detector recovers. Hits during that unit are hidden and leave recovery on schedule. With noiseless storage, elapsed time T including waits and at most M interventions per run, optimal Fisher information at zero has order **min{M,T²}**.
+
+[Detector Dead Time Metrology](https://github.com/GoGoKo699/Detector-Dead-Time-Metrology/blob/5a2a0c1bafbd131b9e8544268e4661da10a46e05/science/swap.md) gives the matching protocol. A flip routes the state into a fresh memory qubit, and the timestamp selects which qubit to keep. The [adaptive converse](science/detector_bound.md) bounds the information gained between interventions even when reports determine how long the controller waits. In the model without reports, commuting degree-one noise allows at most order T information.
 
 ## One message can restore inverse-square precision
 
@@ -37,7 +43,7 @@ The lower bound in the second row does not assert that the standard quantum limi
 
 ## Read the science
 
-Start with the [model, assumptions and exact statements](science/model.md), then follow the construction and converse. The [interpretation](science/interpretation.md) explains why finite correction intervals and compensation precision are distinct resources.
+For the monitored experiment start with the [stopped-gap proof](science/detector_bound.md). For global estimation start with the [model, assumptions and exact statements](science/model.md), then follow the construction and converse. The [interpretation](science/interpretation.md) explains why finite correction intervals and compensation precision are distinct resources.
 
 | To inspect | Authoritative account |
 |---|---|
@@ -67,11 +73,11 @@ python3 -m pip install -r verification/requirements.txt
 python3 verification/run_all.py
 ```
 
-The suite checks preset scans and the one-message crossover, noncommuting algebra recovery and exact channel derivatives, the transverse-qubit response, grid-estimator margins, physical Choi bounds, the four-level fast protocol, and polynomial-syndrome and channel-information calculations for the correction-budget law. It writes numerical results under `verification/results/`. Finite matrix computations support their tested cases; the general and asymptotic statements depend on the analytical proofs.
+The suite checks the visible-record and hidden-parity calculation, preset scans and the one-message crossover, noncommuting algebra recovery and exact channel derivatives, the transverse-qubit response, grid-estimator margins, physical Choi bounds, the four-level fast protocol, and polynomial-syndrome and channel-information calculations for the correction-budget law. It writes numerical results under `verification/results/`. Finite matrix computations support their tested cases; the general and asymptotic statements depend on the analytical proofs.
 
 ## Scope
 
-The model assumes parameter-independent Hermitian Markovian noise, a known signal generator, ideal instantaneous boundary operations, noiseless ancillas and a calibrated physical compensation field. There is one active sensing system and no access to its environment, no subinterval control and no quantum-coherent control register for the field. The general positive theorem tolerates unknown bounded rates along known noise directions. The correction-budget law uses known commuting dephasing. The grid upper bound assumes the transverse noise rate is known and positive. Unknown field bias, faulty recovery, noisy ancillas and general non-Hermitian jumps are outside these guarantees.
+The global risk model assumes parameter-independent Hermitian Markovian noise, a known signal generator, ideal instantaneous boundary operations, noiseless ancillas and a calibrated physical compensation field. There is one active sensing system and no access to its environment, no subinterval control and no quantum-coherent control register for the field. Only the separate local detector theorem supplies delayed jump times. The general positive theorem tolerates unknown bounded rates along known noise directions. The correction-budget law uses known commuting dephasing. The grid upper bound assumes the transverse noise rate is known and positive. Unknown field bias, faulty recovery, noisy ancillas and general non-Hermitian jumps are outside these guarantees.
 
 [The reading guide](llms.txt) maps scientific questions to the appropriate pages.
 

@@ -121,3 +121,9 @@ The local compensated telegraph response and weighted nested-interval estimation
 [Model and results](https://github.com/GoGoKo699/Quantum-Sensing-Without-Bath-Resets/blob/b32469c306b6c4ca1edf3138622336cbf3bec42e/science/model_and_results.md).
 
 The result guarantees local inverse-time risk for a probe coupled to a finite inaccessible persistent environment. Its general construction increases correction rate with the budget; its fixed-cadence subclass is a separate statement.
+
+## Monitoring
+
+- F. Albarelli, M. A. C. Rossi, D. Tamascelli and M. G. Genoni, [Restoring Heisenberg scaling in noisy quantum metrology by monitoring the environment](https://quantum-journal.org/papers/q-2018-12-03-110/), Quantum **2**, 110 (2018). Continuous monitoring and inefficient detection.
+- S. Kurdziałek et al., [Using Adaptiveness and Causal Superpositions Against Noise in Quantum Metrology](https://doi.org/10.1103/PhysRevLett.131.090801), Phys. Rev. Lett. **131**, 090801 (2023). Adaptive channel bounds.
+- [Detector Dead Time Metrology](https://github.com/GoGoKo699/Detector-Dead-Time-Metrology/blob/5a2a0c1bafbd131b9e8544268e4661da10a46e05/science/swap.md). The renewal model, conditional syndrome test, exact SWAP channel and block protocol for the [local information theorem](../science/detector_bound.md).

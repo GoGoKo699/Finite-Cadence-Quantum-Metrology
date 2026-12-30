@@ -251,6 +251,8 @@ Dependency links name earlier milestones whose ideas are needed. They describe t
 
 **Source pointers:** [Uniform channel information](../science/converse_proof.md#3-a-uniformly-finite-channel-information-bound); [adaptive histories and memory](../science/converse_proof.md#4-adaptive-histories-and-coherent-memory-are-included); [RLD21, Propositions 29 and 38](../references/SOURCES.md#rld21). RLD is a research-level ingredient beyond the selected anchor.
 
+**Monitored example.** In the [stopped gap](../science/detector_bound.md), derive the hidden duration for a partially blind start. Identify the pair of Kraus amplitudes that can be rotated without changing any visible timestamp. Explain why a wait that ends on a report still has bounded information cost.
+
 ### M20 — Convert the information bound into the classification
 
 **Central question:** What global estimation obstruction follows from information that grows only linearly with cell count?
@@ -375,7 +377,7 @@ Dependency links name earlier milestones whose ideas are needed. They describe t
 
 **Central question:** How do the fixed-cadence criterion, correction budget and field resolution fit into one physical account?
 
-**Understanding target:** Explain why the full noise algebra governs fixed-cadence protection, how least polynomial degree controls the correction budget for commuting Gaussian dephasing, and how a compensation grid limits an otherwise correctable transverse qubit. State which results need a sufficiently small cell, known rates, a calibrated field or a globally identifiable band. Distinguish cell duration, total cell count, achievable field spacing and [information sent to the field](../science/menu.md). Identify which cost survives fully adaptive measurements in each experiment.
+**Understanding target:** Explain why the full noise algebra governs fixed-cadence protection, how least polynomial degree controls the correction budget for commuting Gaussian dephasing, and how a compensation grid limits an otherwise correctable transverse qubit. State which results need a sufficiently small cell, known rates, a calibrated field or a globally identifiable band. Distinguish cell duration, total cell count, achievable field spacing and [information sent to the field](../science/menu.md). Identify which cost survives fully adaptive measurements in each experiment. For the [delayed detector](../science/detector_bound.md), combine the per-intervention bound with the [SWAP readout](https://github.com/GoGoKo699/Detector-Dead-Time-Metrology/blob/5a2a0c1bafbd131b9e8544268e4661da10a46e05/science/swap.md) and distinguish local information from global risk.
 
 **Dependencies and story role:** [M11](#m11--assemble-the-fixed-cadence-question), [M17](#m17--complete-the-globally-paid-heisenberg-construction), [M20](#m20--convert-the-information-bound-into-the-classification), [M22](#m22--compare-the-fast-and-fixed-clocks-globally), [M28](#m28--interpret-the-matched-resolution-law-with-its-quantifiers), [M29](#m29--follow-the-evidence-from-ingredient-to-conclusion). This is the narrative phase's final synthesis.
 

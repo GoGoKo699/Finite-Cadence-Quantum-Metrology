@@ -19,6 +19,8 @@ The unknown frequency $`\mathstrut{\omega}`$ lies in one fixed band $`\mathstrut
 
 Every used cell counts, including cells spent on calibration, localization or a discarded trial. Between cells the controller can prepare states, apply recoveries, measure, retain noiseless quantum memory and use the measurement record. These boundary operations are ideal and take zero sensing time. One sensor evolves during each cell. There is no access to the environment and no control within a cell. The variable-duration model permits classical feedback on cell durations and stopping, with the budgets obeyed on every history. Since $`\mathstrut{G}`$ commutes with the jumps, a known detuning rotation at a boundary exactly implements a constant counterfield for that cell. A scalar $`\mathstrut{G}`$ carries no frequency information.
 
+With access to [delayed timestamps](detector_bound.md), even the degree-one qubit has a different information law. The hidden part of a short live interval has mean duration of second order in the interval length. This changes the small-cell gauge. The results below retain their unmonitored assumptions.
+
 ## Uniform-interval law
 
 Write $`\mathstrut{R_h^*(T)}`$ for the infimum, over allowed protocols using cells of common length $`\mathstrut{h}`$ with total sensing time at most $`\mathstrut{T}`$, of the worst-case mean-square frequency error on the band. There are positive $`\mathstrut{h_0,T_0}`$ and positive constants that depend only on the fixed sensor and band such that, uniformly for $`\mathstrut{0\lt h\le h_0}`$ and $`\mathstrut{T\ge T_0}`$,

@@ -4,6 +4,7 @@ Question: when do exact noisy cells permit global Heisenberg mean-square precisi
 
 Authoritative reading route:
 - README.md: principal results, navigation, reproduction and scope.
+- science/detector_bound.md: separate local information theorem with delayed reports and residual blindness. The adaptive gap gauge leaves reported times visible. Achievability is in https://github.com/GoGoKo699/Detector-Dead-Time-Metrology/blob/5a2a0c1bafbd131b9e8544268e4661da10a46e05/science/swap.md.
 - science/model.md: exact physical channel, allowed strategies, hard sensing budget, all theorem quantifiers and nuisance-rate distinctions.
 - science/constructive_proof.md: generated-algebra code, explicit universal decoder, integrated finite-cell tangent, quadratic mismatch and fully charged global localization.
 - science/converse_proof.md: exact trajectory support, supported Choi information, arbitrary adaptive history/memory and van Trees bound.
@@ -33,7 +34,7 @@ Preserve these distinctions:
 4. Unknown bounded rates along known directions use an envelope algebra only for the robust positive theorem; zero rates can shrink the actual algebra.
 5. Global minimax error requires the paid localization proof; local QFI alone is insufficient.
 6. The grid upper theorem uses a known positive rate and the matched law uses Delta <= Delta_0 <= W.
-7. No environment record, subcell quantum control, coherent field register, imperfect recovery or noisy ancilla is included.
+7. In the global risk models no environment record, subcell quantum control, coherent field register, imperfect recovery or noisy ancilla is included.
 8. In the commuting correction-budget law, minimal total degree s on the joint spectrum fixes m=ceil(s/2). For m>=2 the minimum cell budget for inverse-square risk is of order T^(m/(m-1)), including variable classical-feedback durations. Cells, rather than the number of gates in a recovery, are charged.
 9. Finite numerical checks do not establish universal analytical statements.
 10. Nielsen–Chuang supplies foundations; the modern adaptive RLD converse and paid global-risk analysis require the explicitly identified research dependencies and project proofs.
