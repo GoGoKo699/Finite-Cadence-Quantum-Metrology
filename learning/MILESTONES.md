@@ -384,3 +384,7 @@ Dependency links name earlier milestones whose ideas are needed. They describe t
 **Conceptual connection:** The relevant resources are the time and number of cells used for sensing, boundary access, and the resolution of the field during a cell. The algebraic and statistical mechanisms determine which resource limits precision in each model.
 
 **Source pointers:** [Model and exact results](../science/model.md); [physical interpretation](../science/interpretation.md); [clock-budget result](../science/cadence_budget.md); [scope of the contribution](../references/RELATED_WORK.md); [Nielsen–Chuang bridge](NIELSEN_CHUANG_BRIDGE.md).
+
+## Applying the final milestone to [three spins or four under shared noise](../science/edge-cadence.md)
+
+Use John Watrous, [*The Theory of Quantum Information*, chapter 3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf) (Cambridge, 2018) for the operational meaning of trace distance and fidelity. Use the three-site cubic representation in the dilation and track the accumulated derivative over M adaptive cells. Compare your calculation with the [finite check](../verification/check_edge_cadence.py).
