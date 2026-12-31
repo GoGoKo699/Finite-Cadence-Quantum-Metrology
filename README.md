@@ -2,6 +2,10 @@
 
 **When can a finite-rate correction clock preserve Heisenberg precision, and how many cells does it take?** The main results measure precision by worst-case mean-square frequency error. A separate monitored model asks how much local information each intervention can buy.
 
+## [Three spins or four under shared noise](science/edge-cadence.md)
+
+Under shared Brownian offset and slope noise, three spins need order T² cells for T^(−1/4) resolution. A fourth spin reaches this scale with the allowed linear cell budget. The [joint analysis](science/edge-cadence.md) connects this model with [Magnetic-Edge-Resolution](https://github.com/GoGoKo699/Magnetic-Edge-Resolution).
+
 ## A delayed detector changes the intervention budget
 
 A qubit accumulates Z phase while unit-rate Poisson Z flips act. The first live hit is reported one unit later, when the detector recovers. Hits during that unit are hidden and leave recovery on schedule. With noiseless storage, elapsed time T including waits and at most M interventions per run, optimal Fisher information at zero has order **min{M,T²}**.
